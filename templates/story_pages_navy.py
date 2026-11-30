@@ -34,5 +34,5 @@ s8=slide(word("Free","books and story times",150),7,"Books don’t have to cost 
 s9=hero_last(baby(13,1080,760,.5,.35,1.0),"Read, chat, repeat","Compare baby book and toy prices from UK shops in one place.",PINK,fg="#fff")
 pin=pin_hero(baby(27,1000,660,.5,.35,1.0),pin_tags("Parenting Tips","Play &amp; Development"),"Reading to your baby: 6 easy habits",
  ["Start from day one","Face to face, talk all day","Touch-and-feel books first","Name what they look at","Repeat songs and rhymes","Take turns: pause for babble"],
- SA,300,NAVY,"#fff",PINK,NAVY,BSL+".","Compare baby book prices at babysorted.com",line="rgba(255,255,255,.2)",photo_h=660,title_fs=54)
+ BA,250,NAVY,"#fff",PINK,NAVY,BSL+".","Compare baby book prices at babysorted.com",line="rgba(255,255,255,.2)",photo_h=660,title_fs=54)
 render(ROOT+"/out/d",[cover,s2,s3,s4,s5,s6,s7,s8,s9],pin,CSS,"#fff")
