@@ -1,53 +1,53 @@
-date,slot,post,cover_baby_photo,pin_baby_photo,status
-2026-11-06,20:00,#30 Wooden vs plastic high chair,11,,published
-2026-11-07,09:00,#31 Bottle feeding starter kit,7,,published
-2026-11-07,20:00,#32 When to switch from carrycot to seat unit,13,,published
-2026-11-08,09:00,Parenting Tips: Baby hates tummy time?,2,,published
-2026-11-08,20:00,#33 Why you should never buy a used car seat,15,,published
-2026-11-09,09:00,#35 Nursery furniture you really need,1,,published
-2026-11-09,20:00,#36 5 feeding gear mistakes new parents make,7,13,published
-2026-11-10,09:00,#37 Pram accessories you need and ones you don't,1,1,published
-2026-11-10,13:00,Lunch pin: 5 high chair habits,,11,published
-2026-11-10,20:00,#38 Best car seats for small cars,13,7,published
-2026-11-11,09:00,#55 Bath time safety in the first year,4,4,published
-2026-11-11,13:00,Lunch pin: falls at home,,2,published
-2026-11-11,14:00,#81 11.11 deals,37,44,published
-2026-11-13,20:00,#39 How to set up a small nursery,31,24,published
-2026-11-14,09:00,#40 Best bottle prep machines,30,38,published
-2026-11-14,13:00,Lunch pin: storing expressed breast milk,,34,published
-2026-11-14,20:00,#41 Breast pump deals this month,23,45,published
-2026-11-15,09:00,#42 Best double pushchairs for twins and siblings,48,46,published
-2026-11-15,13:00,Lunch pin: fitting a car seat with the seat belt,,6,published
-2026-11-15,20:00,#43 Rear-facing for longer,32,40,published
-2026-11-16,09:00,#44 Best changing units and dressers,33,35,published
-2026-11-16,13:00,Lunch pin: second-hand cot mattress,,29,published
-2026-11-16,20:00,#45 How much should you really spend on a pram?,51,44,published
-2026-11-17,09:00,#46 Big baby gear checklist: what to buy before birth,34,24,published
-2026-11-17,13:00,Lunch pin: sterilising bottles,,50,published
-2026-11-17,20:00,#47 Winter car seat safety: the puffy coat rule,21,13,published
-2026-11-18,09:00,#60 Baby-proofing before they crawl,36,31,published
-2026-11-18,13:00,Lunch pin: winter walks without overheating,,6,published
-2026-11-20,20:00,#48 When to move baby from crib to cot,35,32,published
-2026-11-21,09:00,#49 New or second-hand pram,41,51,published
-2026-11-21,13:00,Lunch pin: Black Friday real deal,,5,published
-2026-11-21,20:00,#52 Two car seats in one car,6,1,published
-2026-11-22,09:00,#65 First foods: what you need for weaning,27,38,published
-2026-11-22,13:00,Lunch pin: making up a formula feed,,34,published
-2026-11-22,20:00,#50 Best all-terrain prams,46,45,published
-2026-11-23,09:00,#51 Footmuff vs pram blanket,40,37,published
-2026-11-23,13:00,Lunch pin: long car journeys,,31,published
-2026-11-24,20:00,#53 Moses basket or bedside crib,38,39,published
-2026-11-25,09:00,#20 Black Friday pram deals,44,13,published
-2026-11-25,13:00,Lunch pin: blind cords in the nursery,,30,published
-2026-11-25,20:00,#54 Bottle warmers: do you need one?,18,50,published
-2026-11-26,09:00,#56 What 'from birth' really means on a pushchair,16,45,published
-2026-11-26,13:00,Lunch pin: button batteries before Christmas,,32,published
-2026-11-26,20:00,#75 Teething: what helps,5,1,published
-2026-11-27,09:00,#21 Black Friday car seat deals,9,23,published
-2026-11-27,13:00,Lunch pin: calm bottle feeds,,34,published
-2026-11-30,20:00,#58 Tog ratings explained,24,51,draft
-2026-12-01,09:00,#59 First cups,39,38,draft
-2026-12-01,13:00,Lunch pin: a baby-safe Christmas,,26,draft
-2026-12-01,20:00,#61 Parent-facing vs forward-facing,45,48,draft
-2026-12-02,09:00,#70 Reading to your baby,50,27,draft
-2026-12-02,13:00,Lunch pin: baby seat in the front,,33,draft
+date,slot,post,cover_baby_photo,pin_baby_photo,status,last_baby_photo
+2026-11-06,20:00,#30 Wooden vs plastic high chair,11,,published,
+2026-11-07,09:00,#31 Bottle feeding starter kit,7,,published,
+2026-11-07,20:00,#32 When to switch from carrycot to seat unit,13,,published,
+2026-11-08,09:00,Parenting Tips: Baby hates tummy time?,2,,published,
+2026-11-08,20:00,#33 Why you should never buy a used car seat,15,,published,
+2026-11-09,09:00,#35 Nursery furniture you really need,1,,published,
+2026-11-09,20:00,#36 5 feeding gear mistakes new parents make,7,13,published,
+2026-11-10,09:00,#37 Pram accessories you need and ones you don't,1,1,published,
+2026-11-10,13:00,Lunch pin: 5 high chair habits,,11,published,
+2026-11-10,20:00,#38 Best car seats for small cars,13,7,published,
+2026-11-11,09:00,#55 Bath time safety in the first year,4,4,published,
+2026-11-11,13:00,Lunch pin: falls at home,,2,published,
+2026-11-11,14:00,#81 11.11 deals,37,44,published,
+2026-11-13,20:00,#39 How to set up a small nursery,31,24,published,
+2026-11-14,09:00,#40 Best bottle prep machines,30,38,published,
+2026-11-14,13:00,Lunch pin: storing expressed breast milk,,34,published,
+2026-11-14,20:00,#41 Breast pump deals this month,23,45,published,
+2026-11-15,09:00,#42 Best double pushchairs for twins and siblings,48,46,published,
+2026-11-15,13:00,Lunch pin: fitting a car seat with the seat belt,,6,published,
+2026-11-15,20:00,#43 Rear-facing for longer,32,40,published,
+2026-11-16,09:00,#44 Best changing units and dressers,33,35,published,
+2026-11-16,13:00,Lunch pin: second-hand cot mattress,,29,published,
+2026-11-16,20:00,#45 How much should you really spend on a pram?,51,44,published,
+2026-11-17,09:00,#46 Big baby gear checklist: what to buy before birth,34,24,published,
+2026-11-17,13:00,Lunch pin: sterilising bottles,,50,published,
+2026-11-17,20:00,#47 Winter car seat safety: the puffy coat rule,21,13,published,
+2026-11-18,09:00,#60 Baby-proofing before they crawl,36,31,published,
+2026-11-18,13:00,Lunch pin: winter walks without overheating,,6,published,
+2026-11-20,20:00,#48 When to move baby from crib to cot,35,32,published,
+2026-11-21,09:00,#49 New or second-hand pram,41,51,published,
+2026-11-21,13:00,Lunch pin: Black Friday real deal,,5,published,
+2026-11-21,20:00,#52 Two car seats in one car,6,1,published,
+2026-11-22,09:00,#65 First foods: what you need for weaning,27,38,published,
+2026-11-22,13:00,Lunch pin: making up a formula feed,,34,published,
+2026-11-22,20:00,#50 Best all-terrain prams,46,45,published,
+2026-11-23,09:00,#51 Footmuff vs pram blanket,40,37,published,
+2026-11-23,13:00,Lunch pin: long car journeys,,31,published,
+2026-11-24,20:00,#53 Moses basket or bedside crib,38,39,published,
+2026-11-25,09:00,#20 Black Friday pram deals,44,13,published,
+2026-11-25,13:00,Lunch pin: blind cords in the nursery,,30,published,
+2026-11-25,20:00,#54 Bottle warmers: do you need one?,18,50,published,
+2026-11-26,09:00,#56 What 'from birth' really means on a pushchair,16,45,published,
+2026-11-26,13:00,Lunch pin: button batteries before Christmas,,32,published,
+2026-11-26,20:00,#75 Teething: what helps,5,1,published,
+2026-11-27,09:00,#21 Black Friday car seat deals,9,23,published,
+2026-11-27,13:00,Lunch pin: calm bottle feeds,,34,published,
+2026-11-30,20:00,#58 Tog ratings explained,59,60,draft,62
+2026-12-01,09:00,#59 First cups,53,55,draft,56
+2026-12-01,13:00,Lunch pin: a baby-safe Christmas,,26,draft,
+2026-12-01,20:00,#61 Parent-facing vs forward-facing,57,58,draft,66
+2026-12-02,09:00,#70 Reading to your baby,70,68,draft,69
+2026-12-02,13:00,Lunch pin: baby seat in the front,,54,draft,

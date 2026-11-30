@@ -15,7 +15,7 @@ l1=pin_hero(baby(26,1000,680,.42,.45,1.0),pin_tags("Parenting Tips","Play &amp; 
   None,0,"#fff",NAVY,PINK,NAVY,f"Sources: {ROS}; GOV.UK.","Compare baby gift prices at babysorted.com",line=PINK,photo_h=660,title_fs=56)
 shot(ROOT+"/out/l1",css("#fff",NAVY,NAVY,"#fff"),l1)
 CG=b("cloudg3.png",800)
-l2=pin_hero(baby(33,1000,640,.5,.4,1.0),pin_tags("Tips","Car Seats"),"Baby seat in the front? 5 rules",
+l2=pin_hero(baby(54,1000,640,.56,.52,1.6),pin_tags("Tips","Car Seats"),"Baby seat in the front? 5 rules",
   ["The back seat is safer","Rear-facing: airbag must be off","Check the car handbook first","Forward-facing: seat right back","Never in a side-facing seat"],
   CG,200,MINT,NAVY,NAVY,"#fff",f"Sources: GOV.UK; {ROS}. A rear-facing seat in front of an active airbag is illegal.","Compare car seat prices at babysorted.com",line="#fff",photo_h=640,title_fs=58)
 shot(ROOT+"/out/l2",css(MINT,NAVY,NAVY,"#fff"),l2)

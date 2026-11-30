@@ -18,7 +18,7 @@ def slide(inner,pill,title,body,src=NHS):
 <div class="b" style="margin-top:18px;font-size:38px">{body}</div></div>{s}'''
 pimg=lambda s,h: f'<img src="{s}" style="height:{h}px;max-width:820px;object-fit:contain;{SH}">'
 word=lambda a,c,fs=150: f'<div><div class="h" style="font-size:{fs}px">{a}</div><div style="font-weight:700;font-size:34px;opacity:.7;margin-top:10px">{c}</div></div>'
-cover=hero_cover(baby(39,1080,800,.52,.33,1.8),'<div class="tags"><span class="tag t1">Tips</span><span class="tag t2">Nursing &amp; Feeding</span></div>',
+cover=hero_cover(baby(53,1080,800,.45,.42,1.0),'<div class="tags"><span class="tag t1">Tips</span><span class="tag t2">Nursing &amp; Feeding</span></div>',
  "First cups: what to start with","From 6 months, sips beat sucks.",f'<img src="{MS}" style="width:250px;{SH}">',1,card=ROSE,title_fs=74,pill="Swipe for 7 tips")
 s2=slide(word("6m+","around 6 months, with meals",170),"FROM ~6 MONTHS","Start with sips at mealtimes","Offer sips of water from a cup with meals from around 6 months. Spills are part of learning.")
 s3=slide(pimg(MC,330),"NO VALVE","Open or free-flow cup","An open cup, or a free-flow cup without a valve, helps your baby learn to sip rather than suck. It’s better for their teeth too.")
@@ -27,8 +27,8 @@ s5=slide(pimg(MS,400),"WATER","Tap water, no boiling needed","Drinking water for
 s6=slide(word("12m","cows’ milk as a main drink",170),"COWS’ MILK","In food first, as a drink later","Cows’ milk can go in cooking from around 6 months, but not as a main drink until 12 months.")
 s7=slide(word("No juice","needed in year one",130),"SKIP","Juice and squash can wait","Babies under 12 months don’t need fruit juice or smoothies. Squash can cause tooth decay, even when diluted.")
 s8=slide(word("Age 1","time to move off the bottle",170),"FIRST BIRTHDAY","From 1, cup instead of bottle","Once your baby is 1, the NHS says bottle feeding should be discouraged. In a bottle or trainer cup: only milk or water.")
-s9=hero_last(baby(30,1080,760,.6,.4,1.1),"Sip, spill, repeat","Compare baby cup prices from UK shops in one place.","#fff")
-pin=pin_hero(baby(38,1000,660,.5,.45,1.15),pin_tags("Tips","Nursing &amp; Feeding"),"First cups: 6 simple rules",
+s9=hero_last(baby(56,1080,760,.5,.36,1.0),"Sip, spill, repeat","Compare baby cup prices from UK shops in one place.","#fff")
+pin=pin_hero(baby(55,1000,660,.5,.36,1.0),pin_tags("Tips","Nursing &amp; Feeding"),"First cups: 6 simple rules",
  ["Start sips at around 6 months","Open or free-flow, no valve","Tap water: no boiling from 6m","Cows’ milk as a drink from 12m","No juice needed in year one","From age 1, move off the bottle"],
  MC,200,ROSE,NAVY,NAVY,"#fff","Source: NHS.","Compare baby cup prices at babysorted.com",line="#fff",photo_h=660,title_fs=58)
 render(ROOT+"/out/b",[cover,s2,s3,s4,s5,s6,s7,s8,s9],pin,CSS,NAVY)

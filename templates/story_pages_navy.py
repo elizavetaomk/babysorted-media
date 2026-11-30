@@ -22,7 +22,7 @@ def slide(inner,n,title,body,src=BSL):
 <div class="b" style="margin-top:16px;font-size:38px;opacity:.92">{body}</div></div>{s}'''
 pimg=lambda s,h,w=820: f'<img src="{s}" style="max-height:{h}px;max-width:{w}px;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(5,31,69,.18))">'
 word=lambda a,c,fs=140: f'<div><div class="h" style="font-size:{fs}px">{a}</div><div style="font-weight:700;font-size:34px;opacity:.65;margin-top:10px">{c}</div></div>'
-cover=hero_cover(baby(50,1080,800,.45,.5,1.0),'<div class="tags"><span class="tag t1">Parenting Tips</span><span class="tag t2">Play &amp; Development</span></div>',
+cover=hero_cover(baby(70,1080,800,.55,.45,1.1),'<div class="tags"><span class="tag t1">Parenting Tips</span><span class="tag t2">Play &amp; Development</span></div>',
  "Reading to your baby: start now","It’s never too early for a book.",f'<img src="{BF}" style="width:270px;border-radius:10px;{SH}">',1,card=NAVY,fg="#fff",pill_bg=PINK,pill_fg=NAVY,title_fs=74,pill="Swipe for 7 tips")
 s2=slide(word("Day one","is not too early"),1,"It’s never too early","Even before babies can talk, they enjoy hearing you read. Even small babies like looking at picture books.",NHS)
 s3=slide(pimg(BF,450,420),2,"Your face is the first picture","Hold your baby close, face to face, and talk about what you’re doing, from nappy changes to the walk to the shops.")
@@ -31,8 +31,8 @@ s5=slide(pimg(SO,400,760),4,"Name what they’re looking at","Watch what catches
 s6=slide(word("Again!","same songs, same rhymes"),5,"Repeat, repeat, repeat","Sing the same songs and rhymes again and again. If your baby copies a sound, say it back to them.")
 s7=slide(pimg(BA,430,520),6,"Take turns, like a chat","Say something, then pause so your baby can ‘answer’ with a coo or babble. Then it’s your turn again.")
 s8=slide(word("Free","books and story times",150),7,"Books don’t have to cost a thing","Look out for a free Bookstart Baby pack in the first year, usually from your health visitor. Libraries are free, and some run baby story times.",NHS)
-s9=hero_last(baby(13,1080,760,.5,.35,1.0),"Read, chat, repeat","Compare baby book and toy prices from UK shops in one place.",PINK,fg="#fff")
-pin=pin_hero(baby(27,1000,660,.5,.35,1.0),pin_tags("Parenting Tips","Play &amp; Development"),"Reading to your baby: 6 easy habits",
+s9=hero_last(baby(69,1080,760,.5,.42,1.0),"Read, chat, repeat","Compare baby book and toy prices from UK shops in one place.",PINK,fg="#fff")
+pin=pin_hero(baby(68,1000,660,.62,.45,1.0),pin_tags("Parenting Tips","Play &amp; Development"),"Reading to your baby: 6 easy habits",
  ["Start from day one","Face to face, talk all day","Touch-and-feel books first","Name what they look at","Repeat songs and rhymes","Take turns: pause for babble"],
  BA,250,NAVY,"#fff",PINK,NAVY,BSL+".","Compare baby book prices at babysorted.com",line="rgba(255,255,255,.2)",photo_h=660,title_fs=54)
 render(ROOT+"/out/d",[cover,s2,s3,s4,s5,s6,s7,s8,s9],pin,CSS,"#fff")
