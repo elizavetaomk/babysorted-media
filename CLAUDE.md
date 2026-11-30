@@ -80,7 +80,10 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      (photos 42 and 49 stay in the "do not use" list; 43 and 52 are crop-only). Rotate photos so the same face isn't reused across nearby posts: the
      1–15 pool is now heavily used, so prefer fresh faces from 16–52 on new posts.
    - Cover photos (owner's request, 13 Nov 2026): a baby photo that has been on a cover must not go on another cover for 30 days.
-     Check `plan/cover_photos.csv` before picking covers, add every new post's cover (and pin) photo there when preparing it, and set its
+   - One baby photo per post (owner's decision, 30 Nov 2026): the cover photo also goes on the last slide and the pin of that post,
+     so each post uses one child. Lunchtime pins use their own photo. Don't reuse a photo on any post within about 2 weeks.
+     Photos 53–72 (Pexels) added 30 Nov 2026; the library page lists their limits.
+     Check `plan/cover_photos.csv` before picking covers, add every new post's cover, pin and last-slide photo there when preparing it, and set its
      status to published once scheduled. Reusing a photo inside a post (inner or last slides, pins) is fine. If fewer than ~10 photos are
      free for covers in the next run, tell the owner she needs to add new photos.
 5. **Captions.**
@@ -144,4 +147,6 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #53 Moses basket or bedside crib (24 Nov) · #20 Black Friday pram deals worth buying (25 Nov, 09:00)
 - #54 Bottle warmers: do you need one? (25 Nov) · #56 What 'from birth' really means on a pushchair (26 Nov, 09:00)
 - Parenting Tips: #75 Teething: what helps (26 Nov) · #21 Black Friday car seat deals (27 Nov, 09:00)
+- #58 Tog ratings explained (30 Nov) · #59 First cups (1 Dec, 09:00)
+- #61 Parent-facing vs forward-facing (1 Dec) · Parenting Tips: #70 Reading to your baby (2 Dec, 09:00)
 - Boxing Day deals topic #34 is kept for just before 26 Dec.
