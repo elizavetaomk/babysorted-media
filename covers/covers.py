@@ -23,12 +23,20 @@ def br(t): return t.replace("\n", "<br>")
 
 # ---- mascot poses (original PNGs, cut from the approved sheet; never redrawn) ----
 POSES = {p.split("_", 1)[1][:-4]: p for p in sorted(os.listdir(f"{HERE}/poses"))}
-def pose(name):
-    return "data:image/png;base64," + base64.b64encode(open(f"{HERE}/poses/{POSES[name]}", "rb").read()).decode()
+def pose(name, clean=False):
+    """clean=True trims the soft light glow around the fur edge (needed on dark backgrounds). Edge only, the character is unchanged."""
+    if not clean:
+        return "data:image/png;base64," + base64.b64encode(open(f"{HERE}/poses/{POSES[name]}", "rb").read()).decode()
+    import io
+    from PIL import Image
+    im = Image.open(f"{HERE}/poses/{POSES[name]}").convert("RGBA")
+    a = im.getchannel("A").point(lambda v: 0 if v < 90 else min(255, int((v - 90) * 255 / 150)))
+    im.putalpha(a); buf = io.BytesIO(); im.save(buf, "PNG")
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
 
-def mbox(name, x, y, w, h, pos="center bottom"):
+def mbox(name, x, y, w, h, pos="center bottom", clean=False):
     """Mascot placed in a fixed box; any pose scales proportionally to fit (no distortion)."""
-    return (f'<img class="m" src="{pose(name)}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;'
+    return (f'<img class="m" src="{pose(name, clean)}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;'
             f'object-fit:contain;object-position:{pos}">')
 
 def photo(name):
@@ -126,7 +134,7 @@ def t08(f):
     label = f.get("label")
     return f'''<body style="background:{bg}">
 <div class="box" style="left:{SX}px;top:{SY+30}px;width:1040px;height:560px;background:{cloud};border-radius:150px;flex-direction:column;justify-content:center;padding:60px 90px">
-  {f'<div class="cap" style="font-size:42px;opacity:.65;margin-bottom:18px">{label}</div>' if label else ''}
+  {f'<div class="s" style="font-size:64px;opacity:.7;margin-bottom:14px">{label}</div>' if label else ''}
   <div class="h fit-box" data-max="150" style="font-size:150px;line-height:1.02;max-height:420px">{br(f["question"])}</div>
 </div>
 <svg class="abs" style="left:1040px;top:470px" width="170" height="150" viewBox="0 0 170 150"><path d="M0 10 Q60 30 160 140 Q90 120 0 120 Z" fill="{cloud}"/></svg>
@@ -156,8 +164,9 @@ def t10(f):
 <div class="abs" style="left:70px;top:{H/2-330}px;width:660px;height:660px;border-radius:50%;background:{disc}"></div>
 {mbox(f.get('pose','sleeping'), 100, H/2-310, 600, 640, "center center")}
 <div class="box" style="left:800px;right:{SX}px;top:{SY}px;bottom:{SY+60}px;flex-direction:column;justify-content:center">
+  {f'<div class="s" style="font-size:64px;opacity:.7;margin-bottom:10px">{f["kicker"]}</div>' if f.get("kicker") else ''}
   <div class="s fit" data-max="100" style="font-size:100px;white-space:nowrap;max-width:704px">{f["small"]}</div>
-  <div class="h fit" data-max="170" style="font-size:170px;white-space:nowrap;max-width:704px">{f["big"]}</div>
+  <div class="h fit" data-max="{f.get('big_max', 170)}" style="font-size:170px;white-space:nowrap;max-width:704px">{f["big"]}</div>
   {f'<div class="cap fit" data-max="46" style="font-size:46px;margin-top:28px;opacity:.75;white-space:nowrap;max-width:704px">{sub}</div>' if sub else ''}
 </div>{logo(x=800)}</body>'''
 
@@ -259,6 +268,7 @@ def t17(f):
     sub = f.get("sub")
     return f'''<body style="background:{bg}">
 <div class="box" style="left:{SX}px;width:920px;top:{SY}px;bottom:{SY}px;flex-direction:column;justify-content:center">
+  {f'<div class="s" style="font-size:64px;opacity:.7;margin-bottom:14px">{f["kicker"]}</div>' if f.get("kicker") else ''}
   <div class="h fit-box" data-max="160" style="font-size:160px;line-height:1.08;max-height:600px">{t}</div>
   {f'<div class="s fit" data-max="52" style="font-size:52px;margin-top:30px;opacity:.75;white-space:nowrap;max-width:940px">{sub}</div>' if sub else ''}
 </div>
@@ -276,15 +286,26 @@ def t18(f):
   <div class="h" style="font-size:72px;margin-top:-4px">{f.get("joiner","&")}</div></div></body>'''
 
 # 19 Hero Product — one product photo on a soft disc as the picture for the topic (never labelled "best" or named), title + label left, mascot at the disc edge.
+def is_wide(name):
+    from PIL import Image
+    w, h = Image.open(f"{HERE}/products/{name}.png").size
+    return w / h > 1.2
+
+def photo19(name):
+    """Tall products fill the disc. Wide products (e.g. monitors) sit centred in the disc, a bit smaller, and the mascot moves left so it never covers them."""
+    if is_wide(name):
+        return pbox(name, 910, H/2-170, 520, 340, "center center")
+    return pbox(name, 880, H/2-320, 600, 620, "center center")
+
 def t19(f):
     bg = c(f.get("bg", "lilac_cloud")); disc = c(f.get("disc", "pure_milk")); pill = c(f.get("pill", "navy"))
     pill_fg = MILK if f.get("pill", "navy") == "navy" else NAVY
     kick = f.get("kicker")
     return f'''<body style="background:{bg}">
 <div class="abs" style="left:800px;top:{H/2-370}px;width:740px;height:740px;border-radius:50%;background:{disc}"></div>
-{pbox(f["photo"], 880, H/2-320, 600, 620, "center center")}
-{mbox(f.get('pose','wow_wink'), 600, H-SY-500+20, 420, 500, "center bottom")}
-<div class="box" style="left:{SX}px;width:600px;top:{SY+40}px;height:440px;flex-direction:column;justify-content:center;align-items:flex-start">
+{photo19(f["photo"])}
+{mbox(f.get('pose','wow_wink'), 480 if is_wide(f["photo"]) else 600, H-SY-(480 if is_wide(f["photo"]) else 500)+20, 420, 480 if is_wide(f["photo"]) else 500, "center bottom", clean=f.get("disc") in ("navy", NAVY, "grey"))}
+<div class="box" style="left:{SX}px;width:600px;top:{SY if is_wide(f["photo"]) else SY+40}px;height:{380 if is_wide(f["photo"]) else 440}px;flex-direction:column;justify-content:center;align-items:flex-start">
   {f'<div class="s fit" data-max="64" style="font-size:64px;opacity:.75;white-space:nowrap;max-width:640px">{kick}</div>' if kick else ''}
   <div class="h fit-box" data-max="120" style="font-size:120px;line-height:1.02;max-height:260px;margin-top:6px">{br(f["title"])}</div>
   {f'<div style="margin-top:26px;background:{pill};color:{pill_fg};border-radius:60px;padding:16px 40px"><div class="s fit" data-max="56" style="font-size:56px;white-space:nowrap;max-width:560px">{f["label"]}</div></div>' if f.get("label") else ''}

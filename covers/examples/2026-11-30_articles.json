@@ -1,0 +1,52 @@
+[
+ {
+  "id": "best-baby-monitors-uk",
+  "template": "19",
+  "kicker": "Buying guide",
+  "title": "Baby monitors,\nmade simple",
+  "label": "Audio, video or smart?",
+  "photo": "leapfrog_lf920",
+  "bg": "pink",
+  "disc": "navy",
+  "pose": "phone"
+ },
+ {
+  "id": "best-double-pushchairs-uk",
+  "template": "04",
+  "left": "Tandem",
+  "left_note": "One behind the other",
+  "right": "Side-by-side",
+  "right_note": "Next to each other",
+  "left_photo": "joie_versiti_tandem",
+  "right_photo": "nipper_double_green",
+  "left_bg": "lilac_cloud",
+  "right_bg": "pink"
+ },
+ {
+  "id": "best-baby-carriers-uk",
+  "template": "10",
+  "small": "Carry them",
+  "big": "close.",
+  "sub": "Wraps, slings or carriers?",
+  "pose": "heart_hug",
+  "bg": "lilac_cloud",
+  "disc": "pure_milk",
+  "big_max": 124,
+  "kicker": "Baby carriers"
+ },
+ {
+  "id": "when-to-change-car-seat-uk",
+  "template": "08",
+  "label": "Car seats",
+  "question": "When to change\nyour car seat?",
+  "bg": "baby_blue"
+ },
+ {
+  "id": "pram-vs-pushchair-vs-stroller",
+  "template": "17",
+  "title": "Pram, pushchair\nor *stroller?*",
+  "sub": "What's the real difference?",
+  "bg": "pink_marshmallow",
+  "kicker": "Pushchairs"
+ }
+]

@@ -24,16 +24,16 @@ berry_candy, lilac_cloud, lavender_candy, fresh_cream, pure_milk` or a hex value
 | 07 | Peekaboo | intro guides, newborn | `title`, `sub`, `bg`, `pose` (peekaboo) |
 | 08 | Little Questions | FAQ, How/Why/When/Do | `question`, `label`, `bg`, `pose` (question) |
 | 09 | Mascot's Picks | lists, gifts | `number`, `caption`, `bg`, `pose` (wow_wink, shopping). Mascot only — no photo version |
-| 10 | Character Portrait | sleep, care, feeding, emotional topics | `small`, `big`, `sub`, `bg`, `disc`, `pose` (sleeping, heart_hug) |
+| 10 | Character Portrait | sleep, care, feeding, emotional topics | `kicker`, `small`, `big`, `big_max`, `sub`, `bg`, `disc`, `pose` (sleeping, heart_hug) |
 | 11 | Help Me Choose | choosing between two things | `left`, `right`, `left_note`, `right_note`, `question`, `pose` (magnifier, wink_think) |
 | 12 | Little Wonders | surprising facts | `title`, `bg`, `pose` (wow_surprise, wow_heart) |
 | 13 | Three Little Steps | how-to guides | `title`, `sub`, `steps` (3 short words), `colors`, `pose` |
 | 14 | Under £X | budget guides | `what`, `price`, `bg`; optional `photo` (product on a white disc + mascot) |
 | 15 | Age Line | "when to" guides | `title`, `stops` [[number, unit]…], `bg`, `accent` |
 | 16 | Big Stat | research numbers | `number`, `label`, `title`, `bg`, `card`, `pose` (laptop). Real figures only |
-| 17 | Highlight Word | tips, what to check | `title` with one `*word*`, `sub`, `bg`, `pose` (magnifier) |
+| 17 | Highlight Word | tips, what to check | `kicker`, `title` with one `*word*`, `sub`, `bg`, `pose` (magnifier) |
 | 18 | Top & Bottom | pairs (summer/winter) | `top`, `bottom`, `joiner`, `top_bg`, `bottom_bg` |
-| 19 | Hero Product | topic shown with one product photo | `photo`, `kicker`, `title`, `label`, `bg`, `pose` |
+| 19 | Hero Product | topic shown with one product photo | `photo`, `kicker`, `title`, `label`, `bg`, `disc`, `pose` |
 
 ## Rules (owner's decisions, 30 Nov 2026)
 
@@ -48,6 +48,11 @@ berry_candy, lilac_cloud, lavender_candy, fresh_cream, pure_milk` or a hex value
   tiny mascot next to big text or a big product, and dislikes the mascot overlapping the product.
 - Numbers must explain themselves. A bare big number next to a product photo was dropped.
 - Up to ~3 main colours per cover. No orange, yellow, dusty shades, stickers, collages, heavy shadows.
+- Category line above the title on every cover that has a title (e.g. "Car seats", "Pushchairs", "Baby carriers"):
+  `label` in 08, `kicker` in 10, 17 and 19. Size 64 px, semibold, so it never gets lost next to the big title.
+- Keep text sizes close: no single short word set much bigger than the line next to it (in 10 use `big_max`, e.g. 124, for short words like "close.").
+- White or light products sit on a navy disc (`"disc": "navy"`), never on a pale disc of a similar tone. The mascot edge is cleaned automatically on dark discs.
+- Product must sit centred in its disc. Wide products (monitors etc.) are centred automatically and the mascot moves left so it does not cover them.
 
 ## Mascot poses (`poses/`)
 
@@ -55,3 +60,7 @@ berry_candy, lilac_cloud, lavender_candy, fresh_cream, pure_milk` or a hex value
 08 wow_surprise · 09 wow_wink (recommends) · 10 wow_heart · 11 wow_delight · 12 shopping · 13 peekaboo ·
 14 phone · 15 wow_back (not used). Wings appear only in the wow_* poses.
 Source poses are about 300 px tall; ask the owner for larger originals if covers look soft.
+
+## Done covers
+- 30 Nov 2026: best-baby-monitors-uk, best-double-pushchairs-uk, best-baby-carriers-uk, when-to-change-car-seat-uk,
+  pram-vs-pushchair-vs-stroller (specs in `examples/2026-11-30_articles.json`).
