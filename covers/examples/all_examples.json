@@ -1,0 +1,303 @@
+[
+ {
+  "id": "01_hospital_bag",
+  "template": "01",
+  "small": "Hospital bag.",
+  "big": "Packed right.",
+  "sub": "The no-fluff UK checklist"
+ },
+ {
+  "id": "04_pram_vs_pushchair",
+  "template": "04",
+  "left": "Pram",
+  "left_note": "Lies flat, 0–6 months",
+  "right": "Pushchair",
+  "right_note": "Sits up, 6 months+"
+ },
+ {
+  "id": "07_hello_newborn",
+  "template": "07",
+  "title": "Hello, newborn!",
+  "sub": "Your first-week essentials"
+ },
+ {
+  "id": "08_face_forward",
+  "template": "08",
+  "label": "Car seats",
+  "question": "When can baby face forward?"
+ },
+ {
+  "id": "09_high_chairs",
+  "template": "09",
+  "number": "7",
+  "caption": "High chairs, compared"
+ },
+ {
+  "id": "10_safe_sleep",
+  "template": "10",
+  "small": "Sweet little",
+  "big": "dreams.",
+  "sub": "Safe sleep, made simple"
+ },
+ {
+  "id": "11_isofix_seatbelt",
+  "template": "11",
+  "left": "ISOFIX",
+  "left_note": "Clicks in",
+  "right": "Seatbelt",
+  "right_note": "Fits any car",
+  "question": "Which one for you?"
+ },
+ {
+  "id": "12_small_buys",
+  "template": "12",
+  "title": "Small buys.\nBig help."
+ },
+ {
+  "id": "01b_nursery",
+  "template": "01",
+  "small": "Small room.",
+  "big": "Big plans.",
+  "sub": "Nursery set-up checklist",
+  "bg": "baby_blue",
+  "accent": "periwinkle"
+ },
+ {
+  "id": "04b_2in1_3in1",
+  "template": "04",
+  "left": "2-in-1",
+  "left_note": "Pram + pushchair",
+  "right": "3-in-1",
+  "right_note": "Adds a car seat",
+  "left_bg": "lilac_cloud",
+  "right_bg": "pink_marshmallow"
+ },
+ {
+  "id": "07b_hello_pram",
+  "template": "07",
+  "title": "Your first pram",
+  "sub": "What to check before you buy",
+  "bg": "baby_blue"
+ },
+ {
+  "id": "08b_cot_bumpers",
+  "template": "08",
+  "label": "Sleep",
+  "question": "Are cot bumpers safe?",
+  "bg": "pink"
+ },
+ {
+  "id": "09b_gifts",
+  "template": "09",
+  "number": "12",
+  "caption": "Baby shower gifts",
+  "pose": "shopping",
+  "bg": "lilac_cloud"
+ },
+ {
+  "id": "10b_feeding",
+  "template": "10",
+  "small": "Feeding,",
+  "big": "with love.",
+  "sub": "Bottles, pumps and more",
+  "pose": "heart_hug",
+  "bg": "pink",
+  "disc": "pure_milk"
+ },
+ {
+  "id": "11b_bottle_breast",
+  "template": "11",
+  "left": "Glass",
+  "left_note": "Lasts for years",
+  "right": "Plastic",
+  "right_note": "Light and cheap",
+  "pose": "wink_think",
+  "question": "Which suits you?",
+  "right_bg": "lilac_cloud"
+ },
+ {
+  "id": "12b_isofix_fact",
+  "template": "12",
+  "title": "Car seats have\nan expiry date",
+  "pose": "wow_heart",
+  "bg": "blue_bubble",
+  "stars": "pure_milk"
+ },
+ {
+  "id": "13a_fold_pram",
+  "template": "13",
+  "title": "How to fold any pram",
+  "sub": "Three easy moves",
+  "steps": [
+   "Unlock",
+   "Fold",
+   "Click"
+  ]
+ },
+ {
+  "id": "13b_first_bath",
+  "template": "13",
+  "title": "Baby's first bath",
+  "sub": "Calm, safe, simple",
+  "bg": "pink",
+  "steps": [
+   "Fill",
+   "Test",
+   "Wash"
+  ],
+  "pose": "heart_hug",
+  "colors": [
+   "pure_milk",
+   "pink_marshmallow",
+   "berry_candy"
+  ]
+ },
+ {
+  "id": "14a_prams_200",
+  "template": "14",
+  "what": "Prams",
+  "price": "£200"
+ },
+ {
+  "id": "14b_cots_150",
+  "template": "14",
+  "what": "Cosy cots",
+  "price": "£150",
+  "bg": "baby_blue"
+ },
+ {
+  "id": "15a_car_seat_stages",
+  "template": "15",
+  "title": "Car seat stages",
+  "stops": [
+   [
+    "0",
+    "months"
+   ],
+   [
+    "15",
+    "months"
+   ],
+   [
+    "4",
+    "years"
+   ],
+   [
+    "12",
+    "years"
+   ]
+  ]
+ },
+ {
+  "id": "15b_high_chair_age",
+  "template": "15",
+  "title": "When to start\na high chair",
+  "stops": [
+   [
+    "4",
+    "months"
+   ],
+   [
+    "6",
+    "months"
+   ],
+   [
+    "9",
+    "months"
+   ]
+  ],
+  "bg": "pink",
+  "accent": "berry_candy"
+ },
+ {
+  "id": "16a_prams_compared",
+  "template": "16",
+  "number": "42",
+  "label": "prams compared",
+  "title": "So you\ndon't have to."
+ },
+ {
+  "id": "16b_prices_checked",
+  "template": "16",
+  "number": "1,200",
+  "label": "prices checked",
+  "title": "Updated every single day.",
+  "bg": "lilac_cloud",
+  "card": "pure_milk"
+ },
+ {
+  "id": "17a_check_fabric",
+  "template": "17",
+  "title": "Always check the *fabric*",
+  "sub": "Small detail, big difference"
+ },
+ {
+  "id": "17b_isofix_label",
+  "template": "17",
+  "title": "Look for the *i-Size* label",
+  "bg": "lilac_cloud",
+  "sub": "The newest UK safety rule"
+ },
+ {
+  "id": "18a_summer_winter",
+  "template": "18",
+  "top": "Summer",
+  "bottom": "Winter",
+  "joiner": "or"
+ },
+ {
+  "id": "18b_day_night",
+  "template": "18",
+  "top": "Day bag",
+  "bottom": "Night bag",
+  "joiner": "&",
+  "top_bg": "pink_marshmallow",
+  "bottom_bg": "periwinkle"
+ },
+ {
+  "id": "14p_prams_200",
+  "template": "14",
+  "what": "Prams",
+  "price": "£200",
+  "photo": "clic2_conifer"
+ },
+ {
+  "id": "14p_highchairs_200",
+  "template": "14",
+  "what": "High chairs",
+  "price": "£200",
+  "photo": "tripp_trapp_mauve",
+  "bg": "baby_blue"
+ },
+ {
+  "id": "04p_full_vs_compact",
+  "template": "04",
+  "left": "Full-size",
+  "left_note": "Big wheels, roomy",
+  "right": "Compact",
+  "right_note": "Light, folds small",
+  "left_photo": "bugaboo_cub",
+  "right_photo": "clic2_conifer",
+  "left_bg": "pink",
+  "right_bg": "lilac_cloud"
+ },
+ {
+  "id": "19p_travel_pick",
+  "template": "19",
+  "kicker": "Travel guide",
+  "title": "Prams for\nflights and trips",
+  "label": "Light and compact",
+  "photo": "clic2_conifer",
+  "bg": "pink"
+ },
+ {
+  "id": "19p_car_seat_pick",
+  "template": "19",
+  "kicker": "First car seat",
+  "title": "What to check\nbefore you buy",
+  "label": "i-Size, rear-facing",
+  "photo": "cybex_cloud_g3",
+  "bg": "baby_blue",
+  "pose": "heart_hug"
+ }
+]

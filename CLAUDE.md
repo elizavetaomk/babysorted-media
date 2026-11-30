@@ -109,6 +109,10 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
    If Metricool cannot find a board, tell the owner instead of picking another one.
    Then set the plan row Status to `Scheduled <date>` and commit the plan.
 
+## Article covers (site, not social)
+Covers for the SEO articles on babysorted.com (1600×900, Fredoka, mascot) live in `covers/`.
+Read `covers/README.md` before making one: templates, fields, and the owner's rules.
+
 ## Posts so far
 - #1 5 pram mistakes · #2 5 car seat mistakes · #3 Crib vs cot vs cot bed · #4 Breast pump types
 - #6 i-Size explained · #7 8 safe sleep checks most parents miss · #9 Pram vs pushchair vs travel system
