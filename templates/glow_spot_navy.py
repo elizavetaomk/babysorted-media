@@ -7,7 +7,7 @@
 import sys; sys.path.insert(0,__file__.rsplit('/',1)[0])
 from extras import *
 CSS=css(NAVY,"#fff",PINK,NAVY)+".t2{background:transparent;box-shadow:inset 0 0 0 3px #fff;color:#fff}"
-YU=b("yuki.png",700); PA=b("panda.png",700); CO=b("cow.png",700); BE=b("bear.png",700)
+YU=b("yuki.png",700); PA=b("panda.png",700); CO=b("cow.png",700); BE=b("yumbear.png",700)
 GLOW=f"radial-gradient(circle, rgba(241,211,223,.95) 0%, rgba(241,211,223,.55) 35%, rgba(241,211,223,0) 68%)"
 def slide(inner,kick,title,body,src=""):
     s=f'<div style="position:absolute;left:70px;right:70px;top:1190px;font-size:23px;font-weight:700;opacity:.75">{src}</div>' if src else ""
@@ -17,7 +17,7 @@ def slide(inner,kick,title,body,src=""):
 <div class="h" style="font-size:66px;margin-top:26px">{title}</div><div class="b" style="margin-top:16px;font-size:38px;opacity:.92">{body}</div></div>{s}'''
 pimg=lambda s,h: f'<img src="{s}" style="height:{h}px;object-fit:contain;filter:drop-shadow(0 20px 22px rgba(0,0,0,.35))">'
 word=lambda a,c,fs=150: f'<div style="text-align:center"><div class="h" style="font-size:{fs}px">{a}</div><div style="font-weight:700;font-size:34px;opacity:.75;margin-top:6px">{c}</div></div>'
-cover=hero_cover(baby(29,1080,800,.5,.55,1.0),'<div class="tags"><span class="tag t1">Buying guide</span><span class="tag t2">Kids Furniture</span></div>',
+cover=hero_cover(baby(24,1080,800,.5,.45,1.0),'<div class="tags"><span class="tag t1">Buying guide</span><span class="tag t2">Kids Furniture</span></div>',
  "Night lights that help at 3am","Bright enough to feed. Soft enough to sleep.",f'<img src="{PA}" style="height:330px;filter:drop-shadow(0 18px 20px rgba(0,0,0,.35))">',1,card=NAVY,fg="#fff",pill_bg=PINK,pill_fg=NAVY,title_fs=74,pill="Swipe for 7 checks")
 s2=slide(word("Low &amp; quiet","the night-feed rule",120),"WHY IT MATTERS","Night feeds: dim, quiet, boring","The NHS suggests keeping lights down low, voices quiet and no play at night, so your baby learns night is different from day.","Source: NHS")
 s3=slide(pimg(YU,400),"CHECK 1","Pick a dimmer, not just on/off","You need enough light to see a latch or a bottle, then less. Several brightness levels beat one bright setting.")
@@ -26,8 +26,8 @@ s5=slide(pimg(CO,420),"CHECK 3","Rechargeable or plug-in?","Rechargeable lights 
 s6=slide(word("Screw?","on the battery lid",150),"CHECK 4","Button batteries: check the lid","Some small night lights run on button batteries. If the battery lid isn’t secured by a screw, keep the light out of reach.","Source: GOV.UK")
 s7=slide(pimg(PA,420),"CHECK 5","Out of reach, cables too","Keep the light and any cable well away from the cot. Wires are a bigger risk once your baby is on the move.","Source: The Lullaby Trust, the UK safer baby sleep charity")
 s8=slide(word("16–20°C","a handy extra",150),"BONUS","A thermometer helps too","Some lights show the room temperature. For sleep, aim for a room of 16–20°C.","Source: The Lullaby Trust, the UK safer baby sleep charity")
-s9=hero_last(baby(34,1080,760,.5,.35,1.0),"Soft light, calm nights","Compare night light prices from UK shops in one place.",PINK,fg="#fff")
-pin=pin_hero(baby(23,1000,660,.5,.3,1.0),pin_tags("Buying guide","Kids Furniture"),"Night lights: 6 checks for 3am feeds",
+s9=hero_last(baby(24,1080,760,.5,.45,1.0),"Soft light, calm nights","Compare night light prices from UK shops in one place.",PINK,fg="#fff")
+pin=pin_hero(baby(24,1000,660,.5,.45,1.0),pin_tags("Buying guide","Kids Furniture"),"Night lights: 6 checks for 3am feeds",
  ["Lights low, voices quiet","Choose a dimmer, not on/off","Tap control or a timer","Rechargeable or plug-in?","Button battery lid with a screw","Keep it and cables out of reach"],
  YU,230,NAVY,"#fff",PINK,NAVY,"Sources: NHS; GOV.UK; The Lullaby Trust, the UK safer baby sleep charity.","Compare night light prices at babysorted.com",line="rgba(255,255,255,.2)",photo_h=660,title_fs=54)
 render(ROOT+"/out/f",[cover,s2,s3,s4,s5,s6,s7,s8,s9],pin,CSS,"#fff")
