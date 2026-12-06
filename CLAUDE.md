@@ -151,4 +151,7 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #61 Parent-facing vs forward-facing (1 Dec) · Parenting Tips: #70 Reading to your baby (2 Dec, 09:00)
 - #62 Car seat groups explained (2 Dec, 21:00) · #63 Night lights that help at 3am (3 Dec, 09:00)
 - #64 Bibs that really work (3 Dec) · #66 How to measure your boot for a pram (4 Dec, 09:00)
+- #67 Car seat safety ratings explained (6 Dec) · #68 Best travel cots (7 Dec, 09:00)
+- #69 Nursing pillows: which shape suits you? (7 Dec) · Parenting Tips: #79 Dummies: when and how (8 Dec, 09:00)
+- #71 Best pushchairs for tall parents (8 Dec) · #72 Grandparents' car: second seat or spare base (9 Dec, 09:00)
 - Boxing Day deals topic #34 is kept for just before 26 Dec.
