@@ -154,4 +154,6 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #67 Car seat safety ratings explained (6 Dec) · #68 Best travel cots (7 Dec, 09:00)
 - #69 Nursing pillows: which shape suits you? (7 Dec) · Parenting Tips: #79 Dummies: when and how (8 Dec, 09:00)
 - #71 Best pushchairs for tall parents (8 Dec) · #72 Grandparents' car: second seat or spare base (9 Dec, 09:00)
+- #73 Baby monitors: what to check first (9 Dec) · #74 Is a nursing chair worth it? (10 Dec, 09:00)
+- #77 Changing bags: what really matters (10 Dec) · #78 Pumping at work: what to pack (11 Dec, 09:00)
 - Boxing Day deals topic #34 is kept for just before 26 Dec.
