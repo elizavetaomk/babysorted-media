@@ -159,4 +159,6 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #85 Highback or backless booster? The UK rules (11 Dec, 21:00) · #86 Baby gifts that really get used (12 Dec, 09:00)
 - #82 Baby carrier or sling: which suits you? (12 Dec) · Parenting Tips: #80 Getting out of the house with a newborn (13 Dec, 09:00)
 - #83 Pushchair wheels: air, foam or EVA? (13 Dec) · #84 Car seats in taxis, planes and hire cars (14 Dec, 09:00)
+- #87 Pressure-fit or screw-fit stair gate? (14 Dec) · #88 Formula feeds away from home (15 Dec, 09:00)
+- #89 Long drives with a newborn (15 Dec) · Parenting Tips: #90 Crying baby? Calm ideas that help (16 Dec, 09:00)
 - Boxing Day deals topic #34 is kept for just before 26 Dec.
