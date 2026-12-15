@@ -97,14 +97,20 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      (Metricool `descendants`); attach the cover; suggest one topic tag.
    - Facebook (owner's request, 24 Nov 2026: publish all our posts to Facebook too): its own caption, same expert tone and plain
      short English, no "link in bio": put the direct article link at the end after a compare-prices call to action, no hashtags,
-     no emojis needed. Main posts go up as a multi-image Facebook post with all carousel slides; lunchtime extras use the pin image.
+     no emojis needed. Facebook format (owner's decision, 15 Dec 2026: carousels show up on Facebook as a cramped grid that doesn't
+     hook anyone): main posts go up as ONE 4:5 image (1080×1350, `fb_hero` in templates/fb_hero.py, saved as `posts/<folder>/fb.jpg`):
+     the post's baby photo big across the top, a short title, all the key points, the product small beside the list, the source line
+     and a compare-prices line; no "swipe" pill, no slide dots. Lunchtime extras use the pin image. The first line of every Facebook
+     caption is a hook under ~100 characters (a surprising fact, a common mistake or a question), because Facebook cuts the text
+     after about two lines; then 2–4 short sentences, then the compare-prices line with the link. Send the 4:5 image to the owner
+     with the batch.
 6. **Send for approval.** Send the slides, pin and all captions to the owner in one message, then send
    a push notification that the post is ready. Do NOT schedule anything before the owner says "ok".
 7. **After "ok": publish.** Convert to JPEG, commit to `posts/<YYYY-MM-DD>-<slug>/`, push, check the
    raw URLs return 200. Schedule in Metricool (brand id `7547984`) for the post's planned slot, **09:00 or 20:00
    Europe/London** (next free slot if that time has already passed): Instagram, Pinterest, Threads and Facebook
    (Facebook added at the owner's request, 24 Nov 2026; lunchtime extras: Pinterest, Threads and Facebook).
-   Each network is a separate Metricool post, because the captions and images differ.
+   Each network is a separate Metricool post, because the captions and images differ. Facebook main posts use `fb.jpg`, not the carousel slides.
    Pinterest boards (pass the exact name as boardId):
    Pushchairs → "Pram & Pushchair Tips" · Car Seats → "Car Seat Safety Tips" ·
    Kids Furniture → "Nursery & Safe Sleep Tips" · Nursing & Feeding → "Breastfeeding & Bottle Feeding Tips".
