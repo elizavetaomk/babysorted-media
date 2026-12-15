@@ -65,14 +65,17 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
    - Cover title = hook (owner's decision, 15 Dec 2026): the cover is the only thing seen in the feed, so its big line states the
      surprising fact or the common mistake ("A pressure-fit gate is the wrong one for the top of the stairs"), not just the topic.
      Never claim "most parents…" or any number without a source.
-   - Instagram Reels (owner's decision, 15 Dec 2026: carousels reach only 2–5 people, new accounts grow through Reels): 3 Reels a week,
-     Instagram only, at 13:00 Europe/London on Tue, Thu and Sat (the lunchtime slots, so they don't clash with carousels). Each Reel
-     reuses the slides of a recently published post: re-render them without the swipe pill and dots (`python3 templates/reel_slides.py
-     <template.py> <out>_reel`), then build the video with `make_reel` in templates/reel_from_slides.py (1080×1920, cover + 5–6 tip
-     slides + last slide, ~2–3 s each, crossfade, one hook line in the band above the slide, no audio). Save as
-     `posts/<post folder>/reel.mp4` + `reel_cover.jpg`. Caption: same Instagram rules (hook, 👉 Watch…, 🔗, 📌, 5 UK hashtags).
-     Schedule as instagramData type REEL with videoThumbnailUrl = reel_cover.jpg. Reels go to the owner for approval with the batch;
-     list them under the lunchtime extras (Mon batch: Tue; Wed batch: Thu; Fri batch: Sat).
+   - Instagram Reels (owner's decision, 15 Dec 2026: carousels reach only 2–5 people, new accounts grow through Reels): as many Reels
+     as posts, i.e. 2 a day, Instagram only, as TRIAL Reels (instagramData type TRIAL_REEL: shown to non-followers first; the owner
+     shares the good ones to followers in the Instagram app). Slots 13:00 and 17:00 Europe/London, so they don't clash with carousels.
+     Each Reel reuses the slides of a recently published or approved post, in order, the oldest post without a Reel first (13:00 takes
+     the previous day's 09:00 post, 17:00 the previous day's 20:00 post). Batches cover the same days as the lunchtime extras
+     (Mon: Tue, Wed = 4 Reels; Wed: Thu, Fri = 4; Fri: Sat, Sun, Mon = 6). Re-render the slides without the swipe pill and dots
+     (`python3 templates/reel_slides.py <template.py> <out>_reel`), then build the video with `make_reel` in
+     templates/reel_from_slides.py (1080×1920, cover + 5–6 tip slides + last slide, ~2–3 s each, crossfade, one sourced hook line in
+     the band above the slide, no audio; skip price slides). Save as `posts/<post folder>/reel.mp4` + `reel_cover.jpg`. Caption: the
+     Instagram rules (hook, 👉 Watch…, 🔗, 📌, 5 UK hashtags), not a copy of the carousel caption. Schedule with videoThumbnailUrl =
+     reel_cover.jpg. Reels go to the owner for approval with the batch.
    - Deals posts look different from normal posts (owner's request, 11 Nov 2026): navy coupon style from `templates/deals_coupon_navy.py`:
      white tear-off coupons with side notches and a dashed tear line, deeper-pink starburst SAVE badges, a tilted deeper-pink event ribbon
      (e.g. "11.11 DEALS", "BLACK FRIDAY"), the dearer shop's price struck through. Covers and pins stay photo-led. Compare the same product
