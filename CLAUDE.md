@@ -70,6 +70,15 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
    - Pinterest: one 2:3 image with all points, no "swipe" pill, no slide dots. Every pin, lunchtime pins too, is photo-led (owner's request, 9 Nov 2026):
      a big baby photo full width across the top (about 45%), then a short title and short one-line points, product small beside the list
      (`pin_hero` in templates/extras.py). Avoid walls of text.
+   - Pinterest format test (owner's decision, 15 Dec 2026, runs 15–30 Dec): since the switch to photo-led pins on 9 Nov, average
+     impressions per pin fell from ~60 to ~10, and outbound clicks have always been 0. During the test, MAIN post pins are product-led
+     (`pin_product` in templates/pin_product.py, saved as `pin_product.jpg`): a search-style headline on top (what people type into
+     Pinterest), the product big on a rounded panel with its aggregator price tag (`Price on BabySorted, <date>`), only 3 key points,
+     then a navy teaser strip ("+3 more checks…" + compare-prices line) so there is a reason to click through to the site. No baby photo.
+     LUNCHTIME pins stay photo-led (`pin_hero`) as the control group. Pin titles read like searches ("Newborn Car Seat on Long Drives:
+     6 UK Safety Checks"); descriptions name what's on the site that isn't on the pin. On the first run after 30 Dec, pull Metricool
+     Pinterest stats (PIPO08 impressions, PIPO09 saves, PIPO10 pin clicks, PIPO11 outbound clicks), compare the two groups and send the
+     owner the result with a recommendation before changing the rule.
    - Baby photos (owner's request, Nov 2026): add a real baby to covers and last slides so the niche reads at a glance; inner slides stay
      product-led. Make them big (owner's request, 9 Nov 2026): covers and last slides are photo-led, with the photo full width across the top
      (about 60% of the slide) and the product inside the text card, not on the photo; pins carry a large photo too. Library: private artifact https://claude.ai/artifact/SCWMb7rm46mY1QULyosL4X (read files with the Artifact tool, `photos/baby_NN.jpg`).
