@@ -62,6 +62,17 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
    - Close-up product style is for covers only; inner slides show whole products at a normal size,
      centred in the free space above the text card.
    - Last slide: babysorted.com/links + navy "Link in bio ↑".
+   - Cover title = hook (owner's decision, 15 Dec 2026): the cover is the only thing seen in the feed, so its big line states the
+     surprising fact or the common mistake ("A pressure-fit gate is the wrong one for the top of the stairs"), not just the topic.
+     Never claim "most parents…" or any number without a source.
+   - Instagram Reels (owner's decision, 15 Dec 2026: carousels reach only 2–5 people, new accounts grow through Reels): 3 Reels a week,
+     Instagram only, at 13:00 Europe/London on Tue, Thu and Sat (the lunchtime slots, so they don't clash with carousels). Each Reel
+     reuses the slides of a recently published post: re-render them without the swipe pill and dots (`python3 templates/reel_slides.py
+     <template.py> <out>_reel`), then build the video with `make_reel` in templates/reel_from_slides.py (1080×1920, cover + 5–6 tip
+     slides + last slide, ~2–3 s each, crossfade, one hook line in the band above the slide, no audio). Save as
+     `posts/<post folder>/reel.mp4` + `reel_cover.jpg`. Caption: same Instagram rules (hook, 👉 Watch…, 🔗, 📌, 5 UK hashtags).
+     Schedule as instagramData type REEL with videoThumbnailUrl = reel_cover.jpg. Reels go to the owner for approval with the batch;
+     list them under the lunchtime extras (Mon batch: Tue; Wed batch: Thu; Fri batch: Sat).
    - Deals posts look different from normal posts (owner's request, 11 Nov 2026): navy coupon style from `templates/deals_coupon_navy.py`:
      white tear-off coupons with side notches and a dashed tear line, deeper-pink starburst SAVE badges, a tilted deeper-pink event ribbon
      (e.g. "11.11 DEALS", "BLACK FRIDAY"), the dearer shop's price struck through. Covers and pins stay photo-led. Compare the same product
@@ -103,7 +114,9 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
    - Calls to action (owner's request, Nov 2026): our main selling point is comparing prices, then features. Every call to action on
      slides, pins and captions says compare prices, e.g. "Compare car seat prices at babysorted.com", never "Compare car seats".
    - Threads: one post under 500 characters, no emojis, ends with a question; link goes in a reply
-     (Metricool `descendants`); attach the cover; suggest one topic tag.
+     (Metricool `descendants`); suggest one topic tag. No image (owner's decision, 15 Dec 2026: text-only posts average ~60 views,
+     posts with the cover ~27). The first line is a hook (a surprising fact, a common mistake, a mild "unpopular opinion"), and the
+     closing question is easy to answer in a word or a choice ("Open cup or sippy cup at yours?", "yes or no?"), not "What's your go-to…?".
    - Facebook (owner's request, 24 Nov 2026: publish all our posts to Facebook too): its own caption, same expert tone and plain
      short English, no "link in bio": put the direct article link at the end after a compare-prices call to action, no hashtags,
      no emojis needed. Facebook format (owner's decision, 15 Dec 2026: carousels show up on Facebook as a cramped grid that doesn't
