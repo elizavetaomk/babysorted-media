@@ -1,4 +1,4 @@
-# Navy "flow drops" layout (16 Dec 2026). Used for: #23 Bottle teats: flow, shape and when to change (Thu 17 Dec 2026, 09:00). Photo 68.
+# Navy "flow drops" layout (16 Dec 2026). Used for: #23 Bottle teats: flow, shape and when to change (moved to Sat 19 Dec 2026, 09:00). Photo 68.
 # Facts: NHS Best Start in Life "What you need for formula feeding" (teats: 2 basic shapes, rounded and natural; flow rates fast, medium,
 # slow; slower flow generally recommended for newborns; switch to faster flow once baby is used to bottle feeding and bigger; spare bottles,
 # brushes); "Bottle feeding your baby" and "Feeding on demand" (bottle almost horizontal, slightly tipped, so milk doesn't flow too fast;
@@ -20,6 +20,6 @@ s=[drops_slide(0,"FLOW RATE",T(),"Slow flow for newborns","A slower-flow teat is
  drops_slide(None,"TEAT FLAT?",T(),"Teat gone flat?","Gently pull on the corner of your baby’s mouth to release the vacuum, then carry on.",NHS),
  drops_slide(None,"SAFETY",word("Stay close","no propped bottles",110),"Never prop the bottle","Don’t leave your baby alone with a propped-up bottle. They could choke on the milk.",NHS),
  drops_slide(None,"EVERY WASH",T(),"Check teats every wash","Wash in hot, soapy water with a bottle brush and check teats for damage. Boiling wears them out faster.",NHS),
- drops_slide("all","PRICES",T(260),"What spare teats cost","Packs of 2 to 6 teats cost £4.40 to £13.80.",small="Prices on BabySorted, 16 Dec 2026")]
+ drops_slide("all","PRICES",T(260),"What spare teats cost","Packs of 2 to 6 teats cost £4.40 to £13.80.",small="Prices on BabySorted, 18 Dec 2026")]
 last=hero_last(baby(PH,1080,760,.55,.55,1.15),"New teats? Compare prices","Compare bottle and teat prices from UK shops in one place.",PINK,fg="#fff")
 render(ROOT+"/out/b",[cover]+s+[last],"",CSS,"#fff")

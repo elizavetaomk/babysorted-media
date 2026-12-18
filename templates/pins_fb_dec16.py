@@ -1,20 +1,20 @@
 # Product-led main pins (Pinterest format test, 15-30 Dec) and Facebook 4:5 images for the 16-18 Dec 2026 posts, plus the photo-led
 # lunchtime pins. Facts and sources as in bouncer_stamps_pink.py, teat_drops_navy.py, toddler_track_white.py and play_blocks_mint.py.
-# Lunch L1 Thu 17 Dec: Moses basket or bedside crib safety basics (topic of #53). The Lullaby Trust "Product guide" (bedside cribs since 2020
+# Lunch L1 (moved to Sat 19 Dec): Moses basket or bedside crib safety basics (topic of #53). The Lullaby Trust "Product guide" (bedside cribs since 2020
 #   should meet BS EN 1130:2019; Moses baskets BS EN 1466:2014 or :2023; mattress firm, head sinks no more than a few mm; flat; fitted
 #   waterproof cover; fits with no gaps; no extra padding; same room as an adult day and night) and "Baby monitors" (same room for the
 #   first six months, day or night). Photo 59. Product: Tutti Bambini Cozee Air 2 (no price shown).
-# Lunch L2 Fri 18 Dec: burping your baby (topic of #31 bottle feeding starter kit). NHS Best Start in Life "How to burp your baby" (support
+# Lunch L2 (moved to Sun 20 Dec): burping your baby (topic of #31 bottle feeding starter kit). NHS Best Start in Life "How to burp your baby" (support
 #   head and neck; over the shoulder, walking can help; sitting on your lap leaning slightly forward, chin supported, no pressure on throat;
 #   face down across your lap; a couple of minutes is enough; trapped wind: lie on back, massage tummy, bicycle legs; still struggling: talk
 #   to your health visitor). Photo 57. Product: Puggle muslin squares (no price shown).
-# Prices read from the BabySorted catalog 16 Dec 2026.
+# Prices re-read from the BabySorted catalog 18 Dec 2026 (unchanged for the products shown).
 from pin_product import pin_product
 from fb_hero import fb_hero, shot_fb
 from dec16_lib import *
 HV=b("a_haven.png",900); TT=b("b_teats.png",900); DI=b("c_dino.png",900); GW=b("c_gaws.png",900); GY=b("d_gym.png",900)
 CZ=b("l_cozee.png",700); MU=b("l_muslin.png",700)
-P="Price on BabySorted, 16 Dec 2026"
+P="Price on BabySorted, 18 Dec 2026"
 # --- product-led main pins
 a=pin_product("BABY BOUNCER SAFETY","Baby bouncer safety: 7 rules to know",HV,500,"£99",P,
   ["Awake and watched only","Asleep? Move them to a cot","Floor only, never a table"],

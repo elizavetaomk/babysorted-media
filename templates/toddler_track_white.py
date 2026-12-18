@@ -1,4 +1,4 @@
-# White "age track" layout (16 Dec 2026). Used for: #13 Toddler bed or cot bed: when to switch (Thu 17 Dec 2026, 20:00). Photo 32.
+# White "age track" layout (16 Dec 2026). Used for: #13 Toddler bed or cot bed: when to switch (moved to Sat 19 Dec 2026, 20:00). Photo 32.
 # Facts: NHS Bedfordshire and Luton Children's Health "Keeping your sleeping baby safe" (most toddlers move from cot to bed between about
 # 18 months and 3 years; many parents change when the toddler can climb out or is too big to sleep comfortably; well-fitted stair gates to
 # stop wandering or falling; bed near a window: secure locks or safety catches). NHS Wirral Community Health "Your toddler's sleep" (move
@@ -20,6 +20,6 @@ s=[track_slide(70,"WHEN",D(),"Most move at 18 months to 3","Most toddlers move f
  track_slide(None,"WINDOWS",word("Lock it","safety catches",140),"Bed by a window?","Fit secure locks or safety catches to that window before the first night.",NHS),
  track_slide(None,"NIGHT WALKS",word("Gate it","top and bottom",140),"Gate the stairs","A toddler in a bed can get up at night. Well-fitted stair gates help stop falls.",NHS),
  track_slide(None,"BUNK BEDS",word("6+","years old",190),"Bunk beds can wait","No bunk beds for children under 6.",ROS),
- track_slide(None,"PRICES",f'<div style="display:flex;gap:30px;align-items:center">{pimg(DI,330,450)}{pimg(GW,330,450)}</div>',"What a toddler bed costs","£69.95 to £745. These two cost £89.95 and £99.95 with a mattress.",small="Prices on BabySorted, 16 Dec 2026")]
+ track_slide(None,"PRICES",f'<div style="display:flex;gap:30px;align-items:center">{pimg(DI,330,450)}{pimg(GW,330,450)}</div>',"What a toddler bed costs","£69.95 to £745. These two cost £89.95 and £99.95 with a mattress.",small="Prices on BabySorted, 18 Dec 2026")]
 last=hero_last(baby(PH,1080,760,.5,.17,1.0),"Big bed time? Compare prices","Compare toddler bed prices from UK shops in one place.",PINK)
 render(ROOT+"/out/c",[cover]+s+[last],"",CSS,NAVY)
