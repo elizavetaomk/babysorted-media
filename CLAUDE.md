@@ -192,4 +192,7 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #83 Pushchair wheels: air, foam or EVA? (13 Dec) · #84 Car seats in taxis, planes and hire cars (14 Dec, 09:00)
 - #87 Pressure-fit or screw-fit stair gate? (14 Dec) · #88 Formula feeds away from home (15 Dec, 09:00)
 - #89 Long drives with a newborn (15 Dec) · Parenting Tips: #90 Crying baby? Calm ideas that help (16 Dec, 09:00)
+- #91 Bouncers and rockers: safe use (18 Dec) · #92 Bottle teats: flow and when to change (19 Dec, 09:00)
+- #93 Toddler bed or cot bed: when to switch (19 Dec) · Parenting Tips: #94 Play in the first year (20 Dec, 09:00)
+- #95 Potty training: when to start (20 Dec) · #96 Baby walkers: what UK experts say (21 Dec, 09:00)
 - Boxing Day deals topic #34 is kept for just before 26 Dec.
