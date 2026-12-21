@@ -199,4 +199,6 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #91 Bouncers and rockers: safe use (18 Dec) · #92 Bottle teats: flow and when to change (19 Dec, 09:00)
 - #93 Toddler bed or cot bed: when to switch (19 Dec) · Parenting Tips: #94 Play in the first year (20 Dec, 09:00)
 - #95 Potty training: when to start (20 Dec) · #96 Baby walkers: what UK experts say (21 Dec, 09:00)
+- #97 Hospital bag checklist (21 Dec) · Parenting Tips: #98 Christmas with a new baby (22 Dec, 09:00)
+- #99 Swaddling: 7 safer rules (22 Dec) · #100 8 shop tests before you buy a pushchair (23 Dec, 09:00)
 - Boxing Day deals topic #34 is kept for just before 26 Dec.
