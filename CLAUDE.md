@@ -102,6 +102,10 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      Photos 16–52 confirmed by the owner (source and licence) on 13 Nov 2026 and may now run, subject to each photo's per-photo limits on the library page
      (photos 42 and 49 stay in the "do not use" list; 43 and 52 are crop-only). Rotate photos so the same face isn't reused across nearby posts: the
      1–15 pool is now heavily used, so prefer fresh faces from 16–52 on new posts.
+   - Cover type alternates (owner's request, 21 Dec 2026): Instagram covers take turns between baby-led (`hero_cover`, the baby photo big
+     on top) and product-led (`product_cover` in templates/dec21_lib.py: the product big on a rounded panel, no baby photo on the cover).
+     Check the cover type of the previous post, including posts in the same batch, and switch. A product-led post still keeps its baby
+     photo on the last slide and the Facebook image; its cover photo column in `plan/cover_photos.csv` stays empty.
    - Cover photos (owner's request, 13 Nov 2026): a baby photo that has been on a cover must not go on another cover for 30 days.
    - One baby photo per post (owner's decision, 30 Nov 2026): the cover photo also goes on the last slide and the pin of that post,
      so each post uses one child. Lunchtime pins use their own photo. Don't reuse a photo on any post within about 2 weeks.

@@ -44,3 +44,15 @@ def test_slide(n,vis,title,body,src="",small="",sticker="IN THE SHOP"):
 <div style="position:absolute;left:96px;top:92px;display:flex;align-items:center;gap:12px"><div class="h" style="background:{NAVY};color:#fff;font-size:30px;padding:12px 24px;border-radius:26px">TEST {n}</div>
 <div style="background:{PINK};color:{NAVY};font-weight:800;font-size:22px;padding:10px 18px;border-radius:20px;letter-spacing:.05em;transform:rotate(-4deg)">{sticker}</div></div>
 {_text(730,title,body,NAVY,small)}{src_line(src)}'''
+
+# Product-led cover (owner's decision, 21 Dec 2026): Instagram covers alternate between baby-led (hero_cover, photo on top) and
+# product-led (this one: the product big on a rounded panel, no baby photo on the cover). The last slide of a product-led post keeps the
+# post's baby photo. In a Reel re-render (reel_slides.py patches hero_cover) the swipe pill is left out here too.
+import extras as _ex
+def product_cover(prod,prod_h,tags_html,title,sub,bg,panel,fg=NAVY,pill_bg=NAVY,pill_fg="#fff",title_fs=76,extra="",pill="Swipe before you buy"):
+    show_pill = _ex.hero_cover.__name__!="hero_cover_nopill"
+    p=f'<div style="position:absolute;left:96px;top:676px;background:{pill_bg};color:{pill_fg};font-weight:700;font-size:28px;padding:12px 24px;border-radius:40px">{pill}</div>' if show_pill else ""
+    return f'''<div style="position:absolute;left:60px;right:60px;top:60px;height:680px;background:{panel};border-radius:48px;display:flex;align-items:center;justify-content:center;gap:20px">
+<img src="{prod}" style="height:{prod_h}px;max-width:900px;object-fit:contain;{SH}">{extra}</div>
+{star(110,110,34,bg)}{star(930,120,26,bg)}{star(960,600,20,bg)}{p}
+<div style="position:absolute;left:70px;right:70px;top:790px;color:{fg}">{tags_html}<div class="h" style="font-size:{title_fs}px;margin-top:18px">{title}</div><div style="font-size:32px;font-weight:600;opacity:.75;margin-top:14px">{sub}</div></div>'''

@@ -15,9 +15,9 @@ CSS=css("#fff",NAVY,NAVY,"#fff")+f".t2{{background:{PINK};box-shadow:none}}"
 SW=b("c_swaddle.png",900); MU=b("c_muslin.png",700)
 PH=4
 big=lambda a,c,fs=150: word(a,c,fs)
-cover=hero_cover(baby(PH,1080,800,.55,.5,1.1),tags("Tips","Kids Furniture",NAVY,"#fff",PINK),"Baby starting to roll? Stop swaddling arms-in",
-  "Rolling, not age, is the sign. 7 safer swaddling rules from The Lullaby Trust.",
-  f'<img src="{SW}" style="height:250px;max-width:280px;object-fit:contain;{SH}">',1,card="#fff",fg=NAVY,pill_bg=NAVY,pill_fg="#fff",title_fs=66)
+# Product-led cover (alternates with baby-led covers, owner's decision 21 Dec 2026).
+cover=product_cover(SW,620,tags("Tips","Kids Furniture",NAVY,"#fff",PINK),"Baby starting to roll? Stop swaddling arms-in",
+  "Rolling, not age, is the sign. 7 safer swaddling rules from The Lullaby Trust.","#fff",PINK,title_fs=70)
 s=[dodont_slide(1,"do",pimg(MU,500,500),"Thin fabric only","Use a thin muslin or a thin cot sheet. Never a blanket: your baby could overheat.",LT),
  dodont_slide(2,"dont",big("Shoulders","stay out of the wrap",140),"Not above the shoulders","Wrapping higher makes it easier for loose fabric to cover your baby’s face.",LT),
  dodont_slide(3,"do",pimg(SW,520,600),"Loose at the hips","Gentle but secure, with room for the legs to bend up and out. Too tight can cause hip problems.",LT,"The hip problem is called developmental dysplasia of the hip."),

@@ -17,9 +17,10 @@ BAG=b("a_bag.png",900); SEAT=b("a_seat.png",900)
 PH=21
 GOV="Source: GOV.UK"
 big=lambda a,c,fs=150: word(a,c,fs)
-cover=hero_cover(baby(PH,1080,800,.5,.42,1.15),tags("Checklist","Bags &amp; Storage",PINK,NAVY),"Pack the car seat, not just the bag",
-  "The NHS hospital bag list, plus the item the law asks for on day one.",
-  f'<img src="{BAG}" style="height:230px;max-width:280px;object-fit:contain;{SH}">',1,card=NAVY,fg="#fff",pill_bg=PINK,pill_fg=NAVY,title_fs=72)
+# Product-led cover (alternates with baby-led covers, owner's decision 21 Dec 2026): the car seat big, the bag small beside it.
+cover=product_cover(SEAT,600,tags("Checklist","Bags &amp; Storage",PINK,NAVY),"Pack the car seat, not just the bag",
+  "The NHS hospital bag list, plus the item the law asks for on day one.",NAVY,"#fff",fg="#fff",pill_bg=PINK,pill_fg=NAVY,title_fs=74,
+  extra=f'<img src="{BAG}" style="height:260px;max-width:300px;object-fit:contain;align-self:flex-end;margin-bottom:70px;{SH}">')
 T=8
 s=[pack_slide(1,T,pimg(SEAT,470,700),"The car seat for the drive home","By law, children must normally travel in a child car seat. That includes the first trip home, so fit it in your car before the due date.",GOV),
  pack_slide(2,T,big("Notes","and birth plan"),"Notes and birth plan on top","Pack your hospital notes and birth plan where you or your birth partner can grab them first."),
