@@ -1,5 +1,5 @@
 # Navy "coupon" style for Deals posts (owner's request, 11 Nov 2026), Boxing Day edition.
-# Used for: #34 Boxing Day baby gear deals (Deals · All categories), Fri 25 Dec 2026, 09:00. Baby-led cover, photo 71 (deals topic, not sleep).
+# Used for: #34 Boxing Day baby gear deals (Deals · All categories), Fri 25 Dec 2026, 09:00. Baby-led cover, photo 83 (deals topic, not sleep; new photo 23 Dec).
 # Same product and colour compared across UK shops in the BabySorted catalog (not shop "was" prices). Prices read 23 Dec 2026:
 #  CuddleCo Etta Nursing Chair Sea Salt Stripe: CuddleCo £349 vs Natural Baby Shower £499
 #  Ickle Bubba Venus Max Double Stroller Black: Ickle Bubba £249 vs Kiddies Kingdom £349
@@ -47,8 +47,8 @@ def deal(i,k,cat,name,lo,ls,hi,hs,h):
 <div style="display:flex;align-items:flex-end;gap:28px;margin-top:20px"><div><div style="font-weight:800;font-size:21px;letter-spacing:.06em;opacity:.6">LOWEST TODAY</div><div class="h" style="font-size:82px;line-height:1">{gbp(lo)}</div><div style="font-size:24px;font-weight:700;margin-top:4px">at {ls}</div></div>
 <div style="padding-bottom:4px"><div style="font-weight:800;font-size:21px;letter-spacing:.06em;opacity:.5">ANOTHER SHOP</div><div class="h" style="font-size:44px;opacity:.5;text-decoration:line-through;text-decoration-thickness:4px">{gbp(hi)}</div><div style="font-size:22px;font-weight:600;opacity:.6">at {hs}</div></div></div></div>'''
     return coupon(50,70,980,1110,660,top,bot)+burst(770,10,270,"GAP",gbp(hi-lo),48)+foot_note(f"Prices on BabySorted, {DATE}. Prices can change.")
-PH=71
-cover=hero_cover(baby(PH,1080,800,.5,.42,1.1),'<div class="tags"><span class="tag t1">Deals</span><span class="tag t2">All categories</span></div>',
+PH=83
+cover=hero_cover(baby(PH,1080,800,.45,.38,1.15),'<div class="tags"><span class="tag t1">Deals</span><span class="tag t2">All categories</span></div>',
   f"Same product, up to {gbp(MAX)} apart today","Know the real price before the Boxing Day sales start.",None,0,card=NAVY,fg="#fff",pill_bg=ROSE,pill_fg=NAVY,pill="Swipe for the gaps",title_fs=74)+ribbon(x=-70,y=60,w=460)+burst(770,470,260,"UP TO",gbp(MAX),48,-8)
 s2=f'''<div style="position:absolute;left:70px;right:70px;top:170px"><div class="kick" style="color:{ROSE};opacity:1">BEFORE BOXING DAY</div><div class="h" style="font-size:76px;margin-top:10px">A “was” price isn’t proof of a saving</div>
 <div class="b" style="margin-top:30px;font-size:38px">The best check is simple: what does the same item, in the same colour, cost at other UK shops today?</div></div>
@@ -60,14 +60,14 @@ T=[("Note today’s lowest price","Then you’ll know if a Boxing Day price is r
 tt="".join(f'''<div style="display:flex;gap:22px;padding:22px 0;border-top:{"0" if i==0 else f"4px dashed {ROSE}"}"><div class="h" style="flex:none;width:58px;height:58px;border-radius:50%;background:{ROSE};color:{NAVY};font-size:30px;display:flex;align-items:center;justify-content:center">{i+1}</div><div><div class="h" style="font-size:40px">{a}</div><div style="font-size:30px;font-weight:500;line-height:1.3;margin-top:6px">{c}</div></div></div>''' for i,(a,c) in enumerate(T))
 s9=f'''<div style="position:absolute;left:70px;right:70px;top:180px"><div class="kick" style="color:{ROSE};opacity:1">IN THE SALES</div><div class="h" style="font-size:76px;margin-top:8px">4 checks so a deal stays a deal</div></div>
 <div style="position:absolute;left:50px;right:50px;top:440px;background:#fff;color:{NAVY};border-radius:34px;padding:14px 44px 18px">{tt}</div>'''+ribbon()
-s10=hero_last(baby(PH,1080,760,.5,.42,1.1),"Compare prices before you buy","See every UK shop’s price for the same product in one place.",ROSE,fg="#fff")+ribbon(x=-70,y=60,w=460)
+s10=hero_last(baby(PH,1080,760,.45,.38,1.15),"Compare prices before you buy","See every UK shop’s price for the same product in one place.",ROSE,fg="#fff")+ribbon(x=-70,y=60,w=460)
 render(ROOT+"/out/h",[cover,s2]+[deal(i+1,*d) for i,d in enumerate(D)]+[s9,s10],"",CSS,"#fff")
 pp=pin_product("BOXING DAY BABY DEALS UK",f"Same baby gear, up to {gbp(MAX)} apart",IM["d_etta"],470,"£349",f"Price on BabySorted, {DATE}",
   ["Etta nursing chair: £150 apart","Venus Max double: £100 apart","Axkid Minikid 4 Max: £95 apart"],
   "+3 more price gaps and 4 sale checks","Compare baby gear prices at babysorted.com",
   f"Lowest vs highest price for the same item at UK shops. Prices on BabySorted, {DATE}. Prices can change.",NAVY,"#fff","#fff",ROSE,NAVY,title_fs=74)
 shot_pin(ROOT+"/out/h_pp",css(NAVY,"#fff",ROSE,NAVY),pp)
-ff=fb_hero(baby(PH,1080,630,.5,.42,1.1),pin_tags("Deals","All categories"),f"Same product, up to {gbp(MAX)} apart",
+ff=fb_hero(baby(PH,1080,630,.45,.38,1.15),pin_tags("Deals","All categories"),f"Same product, up to {gbp(MAX)} apart",
  ["Etta nursing chair: £150","Venus Max double: £100","Axkid Minikid 4 Max: £95","Origin wardrobe: £90","Joolz Hub2: £89.85","Drift gliding crib: £70"],
  IM["d_etta"],200,NAVY,"#fff",ROSE,NAVY,f"Gap between the lowest and highest UK shop price for the same item. Prices on BabySorted, {DATE}.","Compare prices at babysorted.com",line="#1d3a63",title_fs=56)
 shot_fb(ROOT+"/out/h",css(NAVY,"#fff",ROSE,NAVY),ff)
