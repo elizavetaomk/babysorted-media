@@ -133,9 +133,12 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      caption is a hook under ~100 characters (a surprising fact, a common mistake or a question), because Facebook cuts the text
      after about two lines; then 2–4 short sentences, then the compare-prices line with the link. Send the 4:5 image to the owner
      with the batch.
-   - Facebook comparison-intro test (owner's request, 24 Dec 2026): ON HOLD until the owner picks the format. Her point: the post must
-     make our USP obvious at a glance — the SAME product at DIFFERENT shops, with each shop's price. The first draft (3 different products
-     side by side, `fb_compare`) did not show this and was rejected. Until a new format is agreed, keep `fb_hero` for Facebook.
+   - Facebook "same product, every shop" test (owner's decision, 24 Dec 2026, after rejecting a 3-different-products draft): the FB
+     image must make our USP obvious at a glance: ONE product from the post's topic, big, with each UK shop's price for that same
+     product and colour from our catalog, lowest price marked, the gap shown, and a "Compare every shop's price at babysorted.com" button.
+     Pick a product listed in-stock at 2+ shops (same product_group_key); if the topic has none, keep `fb_hero` for that post.
+     The design is NOT approved yet: on the next run, make one sample with the batch and send it to the owner; until she approves it,
+     schedule `fb_hero`. Lunchtime extras keep the pin image. Once live, compare FB link clicks and reach with `fb_hero` posts after ~2 weeks.
 6. **Send for approval.** Send the slides, pin and all captions to the owner in one message, then send
    a push notification that the post is ready. Do NOT schedule anything before the owner says "ok".
 7. **After "ok": publish.** Convert to JPEG, commit to `posts/<YYYY-MM-DD>-<slug>/`, push, check the
@@ -204,4 +207,5 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #95 Potty training: when to start (20 Dec) · #96 Baby walkers: what UK experts say (21 Dec, 09:00)
 - #97 Hospital bag checklist (21 Dec) · Parenting Tips: #98 Christmas with a new baby (22 Dec, 09:00)
 - #99 Swaddling: 7 safer rules (22 Dec) · #100 8 shop tests before you buy a pushchair (23 Dec, 09:00)
-- Boxing Day deals topic #34 is kept for just before 26 Dec.
+- Parenting Tips: #101 New toys at Christmas: 8 safety checks (25 Dec, 09:00) · #34 Boxing Day deals: same product, up to £150 apart (25 Dec)
+- #102 Second-hand cot: 7 checks (26 Dec, 09:00) · #103 Car seat after a crash: replace it? (26 Dec)
