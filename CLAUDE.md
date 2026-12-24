@@ -133,6 +133,16 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      caption is a hook under ~100 characters (a surprising fact, a common mistake or a question), because Facebook cuts the text
      after about two lines; then 2–4 short sentences, then the compare-prices line with the link. Send the 4:5 image to the owner
      with the batch.
+   - Facebook comparison-intro test (owner's request, 24 Dec 2026): main posts on Facebook now open a comparison of 3 specific catalog
+     products for the post's topic, as step 1 of a task the reader finishes on the site. Image: `fb_compare` in templates/fb_compare.py
+     (1080×1350, saved as `fb.jpg`): kicker "<TOPIC QUESTION>? STEP 1", 3 product cards (photo, name, aggregator price, 3 short facts
+     taken from the catalog description, never invented), the price date line, and a navy "YOUR SHORTLIST" box with step 1 ticked
+     (3 to compare) and steps 2–3 open (every UK shop's price, the post's checks), plus a "Finish on babysorted.com" button. No baby photo.
+     Caption: hook first line ("Choosing a cot? Here are 3 side by side to start your shortlist."), 1–2 sentences on how the 3 differ
+     (no prices in the caption), one line naming what is left to do on the site, then "Finish your <x> shortlist and compare prices:
+     <link>". Lunchtime extras keep the pin image on Facebook. The test starts with the 25 Dec posts; after about 2 weeks, compare
+     Facebook link clicks and reach of these posts with the `fb_hero` posts of 15–24 Dec in Metricool and send the owner the result
+     before changing the rule.
 6. **Send for approval.** Send the slides, pin and all captions to the owner in one message, then send
    a push notification that the post is ready. Do NOT schedule anything before the owner says "ok".
 7. **After "ok": publish.** Convert to JPEG, commit to `posts/<YYYY-MM-DD>-<slug>/`, push, check the
