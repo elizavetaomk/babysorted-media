@@ -141,6 +141,9 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      schedule `fb_hero`. Lunchtime extras keep the pin image. Once live, compare FB link clicks and reach with `fb_hero` posts after ~2 weeks.
 6. **Send for approval.** Send the slides, pin and all captions to the owner in one message, then send
    a push notification that the post is ready. Do NOT schedule anything before the owner says "ok".
+   If ANYTHING changes after she has seen the posts (new slots, edited text, a replaced deal or photo, new images), send her the
+   final edited versions (images + captions, with what changed) and wait for a new "ok" before scheduling (owner's rule, 24 Dec 2026).
+   Discuss the details of any new format with her before building it.
 7. **After "ok": publish.** Convert to JPEG, commit to `posts/<YYYY-MM-DD>-<slug>/`, push, check the
    raw URLs return 200. Schedule in Metricool (brand id `7547984`) for the post's planned slot, **09:00 or 20:00
    Europe/London** (next free slot if that time has already passed): Instagram, Pinterest, Threads and Facebook
