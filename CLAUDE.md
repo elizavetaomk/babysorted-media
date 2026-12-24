@@ -81,6 +81,18 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      (e.g. "11.11 DEALS", "BLACK FRIDAY"), the dearer shop's price struck through. Covers and pins stay photo-led. Compare the same product
      and colour across shops in our catalog rather than trusting shop "was" prices (bundle was-prices are often the sum of parts).
    - Instagram API takes max 10 images per carousel.
+   - Price-check posts alternate with informative posts (owner's decision, 24 Dec 2026, after the Boxing Day post showed our USP
+     clearly): main posts go info, price check, info, price check… (2 a day, e.g. 09:00 info and 20:00 price check; continue the
+     alternation across batches, the first price check is Sun 27 Dec 09:00 after the 26 Dec 20:00 info post). A price-check post takes
+     the topic of the neighbouring info post (car seats after a car seat post) and shows the SAME product, same colour, at 2+ UK shops in
+     our catalog (same product_group_key, in stock), with each shop's price, the dearer price struck through and the gap. Design: the
+     navy coupon style of templates/boxing_coupons_navy.py (coupons, starburst GAP badges, photo-led cover) without an event ribbon
+     unless there is a real sale event; 3–6 products, last-but-one slide "checks so a deal stays a deal", last slide as usual.
+     Re-read every price on the day you prepare the batch AND again just before scheduling (24 Dec: one gap vanished overnight); drop
+     or replace any product whose gap has gone and tell the owner. Tags: Deals + category; Pinterest board "Baby Gear Deals UK".
+     These posts don't use a Planned topic: add a plan row "Price check: <category>" when scheduled. After ~2 weeks, compare the two
+     types in Metricool (Instagram reach and saves, Pinterest outbound clicks, Facebook link clicks, Threads views) and send the owner
+     the result before changing the rule.
    - Pinterest: one 2:3 image with all points, no "swipe" pill, no slide dots. Every pin, lunchtime pins too, is photo-led (owner's request, 9 Nov 2026):
      a big baby photo full width across the top (about 45%), then a short title and short one-line points, product small beside the list
      (`pin_hero` in templates/extras.py). Avoid walls of text.
