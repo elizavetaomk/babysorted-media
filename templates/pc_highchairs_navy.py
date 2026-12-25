@@ -10,7 +10,7 @@ import sys; sys.path.insert(0,__file__.rsplit('/',1)[0])
 from price_check import *
 from pin_product import pin_product
 from fb_hero import fb_hero, shot_fb
-DATE="24 Dec 2026"; PH=73
+DATE="25 Dec 2026"; PH=73
 CSS=css(NAVY,"#fff",ROSE,NAVY)+".t2{box-shadow:inset 0 0 0 3px #fff}"
 D=[("h_nova","High chairs","Tutti Bambini Nova Maison 7 in 1, Truffle",84.50,"Tutti Bambini",124.95,"Winstanleys Pramworld",470,3),
    ("h_switch","High chairs","Ickle Bubba Switch, Pearl Grey",59.00,"Ickle Bubba",99.00,"Kiddies Kingdom",470,3),
