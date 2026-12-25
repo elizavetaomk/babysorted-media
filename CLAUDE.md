@@ -224,3 +224,5 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - #99 Swaddling: 7 safer rules (22 Dec) · #100 8 shop tests before you buy a pushchair (23 Dec, 09:00)
 - Parenting Tips: #101 New toys at Christmas: 8 safety checks (25 Dec, 09:00) · #34 Boxing Day deals: same product, up to £150 apart (25 Dec)
 - #102 Second-hand cot: 7 checks (26 Dec, 09:00) · #103 Car seat after a crash: replace it? (26 Dec)
+- Price check: Car Seats (27 Dec, 09:00) · #104 Ready for the high chair? 7 NHS checks (27 Dec)
+- Price check: High Chairs (28 Dec, 09:00)
