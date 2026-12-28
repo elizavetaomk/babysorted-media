@@ -30,7 +30,7 @@ def headline(top=50,fs=104):
     return f'''<div style="position:absolute;left:56px;right:56px;top:{top}px;color:{NAVY}">
 <div class="h" style="font-size:{fs}px;letter-spacing:-.045em">Don’t buy it yet!</div>
 <div style="display:inline-block;margin-top:10px;background:{NAVY};color:#fff;font-weight:800;font-size:40px;padding:8px 22px;border-radius:16px;transform:rotate(-2deg)">Compare first.</div></div>'''
-def cta(bottom=70,txt="Compare every shop’s price at babysorted.com"):
+def cta(bottom=70,txt="Compare every UK shop’s price at babysorted.com"):
     return f'''<div style="position:absolute;left:40px;right:40px;bottom:{bottom}px;background:{NAVY};color:#fff;border-radius:26px;padding:22px 26px;display:flex;align-items:center;justify-content:center;gap:16px" class="h"><span style="font-size:32px">{txt}</span><span style="font-size:40px">→</span></div>
 <div style="position:absolute;left:56px;right:56px;bottom:22px;display:flex;justify-content:space-between;color:{NAVY};font-size:22px;font-weight:800"><div>BabySorted</div><div>babysorted.com</div></div>'''
 def card(top,h,img_h,show=True,gap=True,bx=790):
@@ -38,13 +38,13 @@ def card(top,h,img_h,show=True,gap=True,bx=790):
     return f'''<div style="position:absolute;left:40px;right:40px;top:{top}px;height:{h}px;background:#fff;border-radius:40px;color:{NAVY};padding:24px 30px">
 <div style="height:{img_h+10}px;display:flex;align-items:center;justify-content:center"><img src="{P["img"]}" style="max-height:{img_h}px;max-width:80%;object-fit:contain;{SH}"></div>
 <div class="h" style="font-size:32px;text-align:center;margin:4px 0 6px">{P["name"]}</div>{rows(P["shops"],show=show)}
-<div style="font-size:19px;font-weight:700;opacity:.6;margin-top:12px">Same product and colour. Prices on BabySorted, {DATE}. Prices can change.</div></div>
+<div style="font-size:19px;font-weight:700;opacity:.6;margin-top:12px">Same product and colour at {len(P["shops"])} UK shops. Prices on BabySorted, {DATE}. Prices can change.</div></div>
 {burst(bx,top-60,240,"SAVE",gbp(hi-lo),46,-8) if gap and show else ""}'''
 POST=headline()+card(300,830,330)+cta()
-FR1=headline(70,130)+card(340,820,330,show=False,gap=False)+cta(70,f"Same {P['what']}. {len(P['shops'])} shops. Guess the gap?")
+FR1=headline(70,130)+card(340,820,330,show=False,gap=False)+cta(70,f"Same {P['what']}. {len(P['shops'])} UK shops. Guess the gap?")
 FR3=f'''<div style="position:absolute;left:56px;right:56px;top:200px;color:{NAVY};text-align:center"><div class="h" style="font-size:96px">Same {P["what"]}.<br>{gbp(max(p for _,p in P["shops"])-min(p for _,p in P["shops"]))} less.</div>
 <div style="font-size:38px;font-weight:600;margin-top:24px;opacity:.8">We check every UK shop’s price for the same product, so you don’t have to.</div></div>
-<div style="position:absolute;left:0;right:0;top:640px;display:flex;justify-content:center"><img src="{P["img"]}" style="height:400px;{SH}"></div>'''+cta(70,"Compare first at babysorted.com")
+<div style="position:absolute;left:0;right:0;top:640px;display:flex;justify-content:center"><img src="{P["img"]}" style="height:400px;{SH}"></div>'''+cta(70,"Compare UK prices first at babysorted.com")
 CSS=css(PINK,NAVY,NAVY,"#fff")
 out=ROOT+"/out/ad_sample"; os.makedirs(out,exist_ok=True)
 from playwright.sync_api import sync_playwright
