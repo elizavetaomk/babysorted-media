@@ -225,4 +225,6 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - Parenting Tips: #101 New toys at Christmas: 8 safety checks (25 Dec, 09:00) · #34 Boxing Day deals: same product, up to £150 apart (25 Dec)
 - #102 Second-hand cot: 7 checks (26 Dec, 09:00) · #103 Car seat after a crash: replace it? (26 Dec)
 - Price check: Car Seats (27 Dec, 09:00) · #104 Ready for the high chair? 7 NHS checks (27 Dec)
-- Price check: High Chairs (28 Dec, 09:00)
+- Price check: High Chairs (28 Dec, 09:00) · #105 Buying a pram in the January sales (28 Dec)
+- Price check: Pushchairs (29 Dec, 09:00) · #106 Nursery furniture sets: 7 checks (29 Dec)
+- Price check: Nursery furniture (30 Dec, 09:00)
