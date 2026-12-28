@@ -12,8 +12,19 @@ import sys,os; sys.path.insert(0,__file__.rsplit('/',1)[0])
 from price_check import *
 from dec10_lib import shot_pin
 DATE="28 Dec 2026"
-P=dict(img=b("x_cloudt.png",900),name="Cybex Cloud T i-Size, Sepia Black",short="Cybex Cloud T",what="car seat",
-       shops=[("Kiddies Kingdom",149.00),("Natural Baby Shower",165.00),("Mamas &amp; Papas",199.95),("Winstanleys Pramworld",199.95)])
+ADS={
+ "cloudt":dict(cut="x_cloudt.png",name="Cybex Cloud T i-Size, Sepia Black",what="car seat",hook="Don’t buy a Cybex Cloud T until you’ve seen this.",
+   shops=[("Kiddies Kingdom",149.00),("Natural Baby Shower",165.00),("Mamas &amp; Papas",199.95),("Winstanleys Pramworld",199.95)]),
+ # Stokke Snoozi Bassinet Graphite Grey, read 28 Dec 2026: Winstanleys Pramworld £144.95, Natural Baby Shower £290 (same group key).
+ "snoozi":dict(cut="x_snoozi.png",name="Stokke Snoozi Bassinet, Graphite Grey",what="bassinet",hook="Don’t buy a Stokke Snoozi until you’ve seen this.",
+   shops=[("Winstanleys Pramworld",144.95),("Natural Baby Shower",290.00)]),
+ # Doona i Car Seat & Stroller Desert Green, read 28 Dec 2026: Mamas & Papas £319 (not grouped in the catalog, same name), Doona £359,
+ # CuddleCo £399. Winstanleys' listing adds a free seat protector, so it is left out.
+ "doonai":dict(cut="x_doonai.png",name="Doona i Car Seat &amp; Stroller, Desert Green",what="Doona",hook="Don’t buy a Doona i until you’ve seen this.",
+   shops=[("Mamas &amp; Papas",319.00),("Doona",359.00),("CuddleCo",399.00)]),
+}
+KEY=os.environ.get("AD","cloudt"); DATE=os.environ.get("AD_DATE",DATE)
+P=dict(ADS[KEY]); P["img"]=b(P["cut"],900); EX=(4-len(P["shops"]))*58
 def rows(shops,fs=34,show=True):
     shops=sorted(shops,key=lambda t:t[1])
     out=""
@@ -40,22 +51,22 @@ def card(top,h,img_h,show=True,gap=True,bx=790):
 <div class="h" style="font-size:32px;text-align:center;margin:4px 0 6px">{P["name"]}</div>{rows(P["shops"],show=show)}
 <div style="font-size:19px;font-weight:700;opacity:.6;margin-top:12px">Same product and colour at {len(P["shops"])} UK shops. Prices on BabySorted, {DATE}. Prices can change.</div></div>
 {burst(bx,top-60,240,"SAVE",gbp(hi-lo),46,-8) if gap and show else ""}'''
-POST=headline()+card(300,830,330)+cta()
-FR1=headline(70,130)+card(340,820,330,show=False,gap=False)+cta(70,f"Same {P['what']}. {len(P['shops'])} UK shops. Guess the gap?")
+POST=headline()+card(300,830,330+EX)+cta()
+FR1=headline(70,130)+card(340,820,330+EX,show=False,gap=False)+cta(70,f"Same {P['what']}. {len(P['shops'])} UK shops. Guess the gap?")
 FR3=f'''<div style="position:absolute;left:56px;right:56px;top:200px;color:{NAVY};text-align:center"><div class="h" style="font-size:96px">Same {P["what"]}.<br>{gbp(max(p for _,p in P["shops"])-min(p for _,p in P["shops"]))} less.</div>
 <div style="font-size:38px;font-weight:600;margin-top:24px;opacity:.8">We check every UK shop’s price for the same product, so you don’t have to.</div></div>
 <div style="position:absolute;left:0;right:0;top:640px;display:flex;justify-content:center"><img src="{P["img"]}" style="height:400px;{SH}"></div>'''+cta(70,"Compare UK prices first at babysorted.com")
 CSS=css(PINK,NAVY,NAVY,"#fff")
-out=ROOT+"/out/ad_sample"; os.makedirs(out,exist_ok=True)
+out=ROOT+"/out/ad_"+KEY; os.makedirs(out,exist_ok=True)
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     br=p.chromium.launch(); pg=br.new_page(viewport=dict(width=1080,height=1350))
     for n,body in [("ad_post",POST),("frame_1",FR1),("frame_2",POST),("frame_3",FR3)]:
         pg.set_content(f"<html><head><style>{CSS}</style></head><body>{body}</body></html>"); pg.wait_for_timeout(300); pg.screenshot(path=f"{out}/{n}.png")
     br.close()
-PIN=headline(60,110).replace("Don’t buy it yet!","Don’t buy it yet!")+card(330,960,420,bx=720)+cta(80)
+PIN=headline(60,110).replace("Don’t buy it yet!","Don’t buy it yet!")+card(330,960,420+EX,bx=720)+cta(80)
 shot_pin(out+"/pin",css(PINK,NAVY,NAVY,"#fff",1000,1500),PIN)
 
 from reel_from_slides import make_reel
-fr=make_reel(out+"/reel.mp4",[out+"/frame_1.png",out+"/frame_2.png",out+"/frame_3.png"],"Don’t buy a Cybex Cloud T until you’ve seen this.","#F1D3DF","#051F45",[2.4,3.4,2.6])
+fr=make_reel(out+"/reel.mp4",[out+"/frame_1.png",out+"/frame_2.png",out+"/frame_3.png"],P["hook"],"#F1D3DF","#051F45",[2.4,3.4,2.6])
 Image.open(fr[0]).convert("RGB").save(out+"/reel_cover.jpg",quality=90)
