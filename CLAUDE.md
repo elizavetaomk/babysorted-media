@@ -80,6 +80,16 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
      white tear-off coupons with side notches and a dashed tear line, deeper-pink starburst SAVE badges, a tilted deeper-pink event ribbon
      (e.g. "11.11 DEALS", "BLACK FRIDAY"), the dearer shop's price struck through. Covers and pins stay photo-led. Compare the same product
      and colour across shops in our catalog rather than trusting shop "was" prices (bundle was-prices are often the sum of parts).
+   - "Don't buy it yet! Compare first." ad post (owner's idea and approval, 28 Dec 2026): an EXTRA post every day at 18:00 Europe/London,
+     on Instagram (single 4:5 image + a short TRIAL Reel at 18:30), Facebook and Pinterest; no Threads. ONE super popular, instantly
+     recognisable product (Doona, Cybex Cloud T, iCandy Peach, Bugaboo Fox, Stokke, Tommee Tippee and the like; owner: never an obscure
+     item) with every UK shop's price for the same model and colour from our catalog (2+ shops, in stock, a real gap; check by name
+     too, the catalog sometimes splits one product into two product_group_keys), lowest marked, dearer struck through, SAVE badge.
+     Template: templates/ad_dont_buy.py (ad_post 1080x1350, pin 1000x1500, 3-frame Reel: prices hidden, prices shown, "Same X. £N less").
+     Click target: babysorted.com/catalog?q=<product name> + UTM (the product-details page redirects to /catalog for now; switch to the
+     product page once it works). No prices in captions. Don't repeat a product within ~2 weeks or one shown in a price check that week.
+     Batches cover the same days as the Reels (Mon: Tue, Wed; Wed: Thu, Fri; Fri: Sat, Sun, Mon); re-read prices before scheduling;
+     these go to the owner for approval with the batch. Pinterest board "Baby Gear Deals UK". Plan row not needed.
    - Instagram API takes max 10 images per carousel.
    - Price-check posts alternate with informative posts (owner's decision, 24 Dec 2026, after the Boxing Day post showed our USP
      clearly): main posts go info, price check, info, price check… (2 a day, e.g. 09:00 info and 20:00 price check; continue the
