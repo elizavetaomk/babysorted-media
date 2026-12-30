@@ -22,6 +22,14 @@ ADS={
  # CuddleCo £399. Winstanleys' listing adds a free seat protector, so it is left out.
  "doonai":dict(cut="x_doonai.png",name="Doona i Car Seat &amp; Stroller, Desert Green",what="Doona",hook="Don’t buy a Doona i until you’ve seen this.",
    shops=[("Mamas &amp; Papas",319.00),("Doona",359.00),("CuddleCo",399.00)]),
+ # Bugaboo Stardust Travel Cot Desert Taupe, read 30 Dec 2026: Samuel Johnston £172 ("1-Second Pop-Up Travel Cot 0-2 Years, Desert Taupe"),
+ # Kiddies Kingdom £191, Natural Baby Shower £225, Winstanleys Pramworld £225. Checked by name (catalog groups only KK and NBS).
+ "stardust":dict(cut="x_stardust.png",name="Bugaboo Stardust Travel Cot, Desert Taupe",what="travel cot",hook="Don’t buy a Bugaboo Stardust until you’ve seen this.",
+   shops=[("Samuel Johnston",172.00),("Kiddies Kingdom",191.00),("Natural Baby Shower",225.00),("Winstanleys Pramworld",225.00)]),
+ # Tommee Tippee Single Electric Breast Pump, read 30 Dec 2026: Samuel Johnston £64.99, Mamas & Papas £99.99 (same group key).
+ # M&P's bundle with extra bottles (£119.98) is a different product and is left out.
+ "ttpump":dict(cut="x_pump.png",name="Tommee Tippee Single Electric Breast Pump",what="breast pump",hook="Don’t buy a Tommee Tippee breast pump until you’ve seen this.",
+   shops=[("Samuel Johnston",64.99),("Mamas &amp; Papas",99.99)]),
 }
 KEY=os.environ.get("AD","cloudt"); DATE=os.environ.get("AD_DATE",DATE)
 P=dict(ADS[KEY]); P["img"]=b(P["cut"],900); EX=(4-len(P["shops"]))*58
