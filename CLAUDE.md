@@ -25,6 +25,8 @@ Sources: NHS, Best Start in Life, Lullaby Trust. No medical advice or diagnosis:
 
 1. **Pick the topic.** Open `plan/content_plan.xlsx`, take the first row whose Status is `Planned`.
    Skip a topic that repeats a post already published (mark it `Skipped (duplicate of …)`).
+   A row with Status `Planned (reserved for <date>)` waits for that date: skip it until the batch that covers it. Hooks in new plan rows
+   are drafts: verify every fact against the sources before it goes on a cover.
 2. **Make it genuinely useful.** No obvious, generic advice. Every post needs non-obvious, practical
    points a parent would save. Verify every fact, number and safety claim against primary UK sources
    (Lullaby Trust, NHS, RoSPA, Which?, gov.uk). Never invent numbers. List sources for the owner.
