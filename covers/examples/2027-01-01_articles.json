@@ -1,0 +1,5 @@
+[
+ {"id":"pram-and-cot-spare-parts-uk","template":"17","kicker":"Spare parts","title":"Find the\n*right* part","sub":"For prams, pushchairs and cots","bg":"baby_blue","pose":"magnifier"},
+ {"id":"chicco-next2me-spare-parts","template":"13","kicker":"Chicco Next2Me","title":"Spare parts, sorted","steps":["Mattress","Wheels","Straps"],"colors":["pure_milk","pink_marshmallow","berry_candy"],"bg":"pink","pose":"sit_front"},
+ {"id":"bedside-crib-replacement-mattress-uk","template":"08","label":"Bedside cribs","question":"Which mattress\nfits your crib?","bg":"lilac_cloud"}
+]

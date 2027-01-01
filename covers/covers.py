@@ -113,6 +113,7 @@ def t04(f):
     vs_top = H/2 - 78 if not ph else 330
     return f'''<body style="background:linear-gradient(90deg,{l} 0%,{l} 40%,{r} 60%,{r} 100%)">
 {half("l", f["left"], f.get("left_note"), f.get("left_photo"))}{half("r", f["right"], f.get("right_note"), f.get("right_photo"))}
+{f'<div class="box" style="left:0;right:0;top:{SY+20}px;justify-content:center"><div class="s" style="font-size:60px;opacity:.7">{f["kicker"]}</div></div>' if f.get("kicker") and not ph else ''}
 <div class="box" style="left:{W/2-78}px;top:{vs_top}px;width:156px;height:156px;border-radius:50%;background:{MILK};align-items:center;justify-content:center">
   <div class="h" style="font-size:70px;margin-top:-6px">vs</div></div>
 </body>'''
@@ -174,15 +175,17 @@ def t10(f):
 def t11(f):
     bg = c(f.get("bg", "fresh_cream")); l = c(f.get("left_bg", "baby_blue")); r = c(f.get("right_bg", "pink"))
     q = f.get("question")
+    kt = 70 if f.get("kicker") else 0
     def field(x, col, word, note):
-        return f'''<div class="box" style="left:{x}px;top:{SY+30}px;width:640px;height:470px;background:{col};border-radius:110px;flex-direction:column;align-items:center;justify-content:center;padding-bottom:30px">
+        return f'''<div class="box" style="left:{x}px;top:{SY+30+kt}px;width:640px;height:{470-kt//2}px;background:{col};border-radius:110px;flex-direction:column;align-items:center;justify-content:center;padding-bottom:30px">
   <div class="h fit" data-group="w" data-max="140" style="font-size:140px;white-space:nowrap;max-width:540px">{word}</div>
   {f'<div class="s fit" data-group="n" data-max="46" style="font-size:46px;margin-top:18px;opacity:.75;white-space:nowrap;max-width:520px">{note}</div>' if note else ''}</div>'''
     return f'''<body style="background:{bg}">
 {field(SX+10, l, f["left"], f.get("left_note"))}{field(W-SX-10-640, r, f["right"], f.get("right_note"))}
-<div class="h abs" style="left:0;right:0;top:{SY+215}px;text-align:center;font-size:56px">vs</div>
-{mbox(f.get('pose','magnifier'), W/2-170, H-SY+14-400, 340, 400)}
-{f'<div class="s fit abs" data-max="52" style="right:{SX}px;bottom:{SY}px;font-size:52px;white-space:nowrap;max-width:500px;text-align:right">{q}</div>' if q else ''}
+<div class="h abs" style="left:0;right:0;top:{SY+215+kt}px;text-align:center;font-size:56px">vs</div>
+{f'<div class="box" style="left:0;right:0;top:{SY-6}px;justify-content:center"><div class="s" style="font-size:60px;opacity:.7">{f["kicker"]}</div></div>' if f.get("kicker") else ''}
+{mbox(f.get('pose','magnifier'), W/2-230, H-SY+14-420, 460, 420)}
+{f'<div class="s fit abs" data-max="60" style="right:{SX}px;bottom:{SY}px;font-size:60px;white-space:nowrap;max-width:440px;text-align:right">{q}</div>' if q else ''}
 {logo()}</body>'''
 
 # 12 Little Wonders — central soft cloud, title on top, WOW pose below, a few small stars.
@@ -191,9 +194,10 @@ def t12(f):
     return f'''<body style="background:{bg}">
 <div class="abs" style="left:230px;right:230px;top:{SY}px;bottom:{SY}px;background:{cloud};border-radius:300px"></div>
 {star(150,140,40,st)}{star(1380,210,30,st,15)}{star(1420,640,44,st)}{star(170,690,26,st,10)}
-<div class="box" style="left:330px;right:330px;top:{SY+44}px;height:310px;flex-direction:column;align-items:center;justify-content:center">
-  <div class="h fit-box" data-max="140" style="font-size:140px;text-align:center;max-height:290px;line-height:1.02">{br(f["title"])}</div></div>
-{mbox(f.get('pose','wow_surprise'), W/2-240, H-SY-6-395, 480, 395)}
+<div class="box" style="left:330px;right:330px;top:{SY+34}px;height:330px;flex-direction:column;align-items:center;justify-content:center">
+  {f'<div class="s" style="font-size:60px;opacity:.7;margin-bottom:8px">{f["kicker"]}</div>' if f.get("kicker") else ''}
+  <div class="h fit-box" data-max="{120 if f.get('kicker') else 140}" style="font-size:140px;text-align:center;max-height:{250 if f.get('kicker') else 290}px;line-height:1.02">{br(f["title"])}</div></div>
+{mbox(f.get('pose','wow_surprise'), W/2-320, H-SY-6-440, 640, 440)}
 {logo()}</body>'''
 
 
@@ -208,6 +212,7 @@ def t13(f):
     sub = f.get("sub")
     return f'''<body style="background:{bg}">
 <div class="box" style="left:{SX}px;right:{SX}px;top:{SY}px;flex-direction:column">
+  {f'<div class="s" style="font-size:60px;opacity:.7;margin-bottom:4px">{f["kicker"]}</div>' if f.get("kicker") else ''}
   <div class="h fit" data-max="130" style="font-size:130px;white-space:nowrap;max-width:1408px">{f["title"]}</div>
   {f'<div class="s fit" data-max="52" style="font-size:52px;margin-top:12px;opacity:.75;white-space:nowrap;max-width:1000px">{sub}</div>' if sub else ''}
 </div>{steps}
@@ -289,13 +294,13 @@ def t18(f):
 def is_wide(name):
     from PIL import Image
     w, h = Image.open(f"{HERE}/products/{name}.png").size
-    return w / h > 1.2
+    return w / h > 1.4
 
 def photo19(name):
     """Tall products fill the disc. Wide products (e.g. monitors) sit centred in the disc, a bit smaller, and the mascot moves left so it never covers them."""
     if is_wide(name):
         return pbox(name, 910, H/2-170, 520, 340, "center center")
-    return pbox(name, 880, H/2-320, 600, 620, "center center")
+    return pbox(name, 940, H/2-300, 560, 590, "center center")
 
 def t19(f):
     bg = c(f.get("bg", "lilac_cloud")); disc = c(f.get("disc", "pure_milk")); pill = c(f.get("pill", "navy"))
