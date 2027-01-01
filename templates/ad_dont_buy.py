@@ -30,6 +30,18 @@ ADS={
  # M&P's bundle with extra bottles (£119.98) is a different product and is left out.
  "ttpump":dict(cut="x_pump.png",name="Tommee Tippee Single Electric Breast Pump",what="breast pump",hook="Don’t buy a Tommee Tippee breast pump until you’ve seen this.",
    shops=[("Samuel Johnston",64.99),("Mamas &amp; Papas",99.99)]),
+ # Owlet Dream Sock Mint, read 1 Jan 2027: Samuel Johnston £206.52, Natural Baby Shower £299, Kiddies Kingdom £299 (checked by name; the
+ # Dream Duo bundle with a camera is a different product and is left out). Price ad only, no health claims.
+ "owlet":dict(cut="x_owlet.png",name="Owlet Dream Sock, Mint",what="Owlet Dream Sock",hook="Don’t buy an Owlet Dream Sock until you’ve seen this.",
+   shops=[("Samuel Johnston",206.52),("Natural Baby Shower",299.00),("Kiddies Kingdom",299.00)]),
+ # UPPAbaby Cruz V3 Pushchair Jake, read 1 Jan 2027: Natural Baby Shower £500, Winstanleys Pramworld £559.95, Kiddies Kingdom £749.99
+ # (checked by name; Pramworld's bundles with a car seat or infant cover are left out).
+ "cruz":dict(cut="x_cruz.png",name="UPPAbaby Cruz V3 Pushchair, Jake",what="pushchair",hook="Don’t buy an UPPAbaby Cruz V3 until you’ve seen this.",
+   shops=[("Natural Baby Shower",500.00),("Winstanleys Pramworld",559.95),("Kiddies Kingdom",749.99)]),
+ # Stokke YOYO 5 Stroller Black (stroller only), read 1 Jan 2027: Natural Baby Shower £384, Winstanleys Pramworld £429 (checked by name;
+ # packs with a bassinet or newborn pack are left out).
+ "yoyo":dict(cut="x_yoyo.png",name="Stokke YOYO 5 Stroller, Black",what="pushchair",hook="Don’t buy a Stokke YOYO 5 until you’ve seen this.",
+   shops=[("Natural Baby Shower",384.00),("Winstanleys Pramworld",429.00)]),
 }
 KEY=os.environ.get("AD","cloudt"); DATE=os.environ.get("AD_DATE",DATE)
 P=dict(ADS[KEY]); P["img"]=b(P["cut"],900); EX=(4-len(P["shops"]))*58
