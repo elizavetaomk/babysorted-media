@@ -239,4 +239,7 @@ Read `covers/README.md` before making one: templates, fields, and the owner's ru
 - Price check: Pushchairs (29 Dec, 09:00) · #106 Nursery furniture sets: 7 checks (29 Dec)
 - Price check: Nursery furniture (30 Dec, 09:00) · #107 Bedside crib: 7 safety checks (30 Dec)
 - Price check: Bedside cribs (31 Dec, 09:00) · Parenting Tips: #108 Nappy rash, 7 NHS tips (31 Dec)
-- Price check: Changing bags (1 Jan 2027, 09:00)
+- Price check: Changing bags (1 Jan 2027, 09:00) · #109 Pushchair winter care: 7 checks (1 Jan)
+- Price check: Footmuffs (2 Jan, 09:00) · Parenting Tips: #110 Gagging or choking? (2 Jan)
+- Price check: High Chairs (3 Jan, 09:00) · #111 Nursery wardrobe: 7 checks (3 Jan)
+- Price check: Nursery furniture (4 Jan, 09:00)
